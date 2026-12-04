@@ -1,0 +1,34 @@
+{
+ "data": [
+  {
+   "id": "96266615",
+   "title": "IT Support",
+   "companyName": "Nga Mataapuna Oranga Limited",
+   "advertiser": {
+    "description": "Nga Mataapuna Oranga Limited"
+   },
+   "locations": [
+    {
+     "label": "Tauranga South, Bay of Plenty"
+    }
+   ],
+   "salaryLabel": "",
+   "listingDate": "2026-12-03T01:54:44Z"
+  },
+  {
+   "id": "96187550",
+   "title": "Customer Support - Night Shift",
+   "companyName": "Grinding Gear Games",
+   "advertiser": {
+    "description": "Grinding Gear Games"
+   },
+   "locations": [
+    {
+     "label": "Henderson, Auckland"
+    }
+   ],
+   "salaryLabel": "$55,000 \u2013 $60,000 per year",
+   "listingDate": "2026-11-29T20:25:57Z"
+  }
+ ]
+}

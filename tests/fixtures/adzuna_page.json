@@ -1,0 +1,31 @@
+{
+ "results": [
+  {
+   "id": "5001",
+   "title": "Backend Developer",
+   "company": {
+    "display_name": "Acme Ltd"
+   },
+   "location": {
+    "display_name": "Auckland"
+   },
+   "salary_min": 90000.0,
+   "salary_max": 120000.4,
+   "redirect_url": "https://www.adzuna.co.nz/land/ad/5001",
+   "created": "2026-12-02T08:00:00Z"
+  },
+  {
+   "id": 5002,
+   "title": "Support Analyst",
+   "company": {
+    "display_name": "Beta NZ"
+   },
+   "location": {
+    "display_name": "Wellington"
+   },
+   "salary_min": 70000,
+   "redirect_url": "https://www.adzuna.co.nz/land/ad/5002",
+   "created": "2026-12-03T09:30:00Z"
+  }
+ ]
+}
