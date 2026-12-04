@@ -1,6 +1,9 @@
 import json
 from datetime import datetime, timedelta, timezone
 
+import pytest
+import requests
+
 from crawler.inz import EmployerCache, lookup_employer, match_status, parse_inz_response
 
 
@@ -117,24 +120,27 @@ def test_cache_set_and_save_roundtrip(tmp_path):
 
 
 class FakeResponse:
-    def __init__(self, payload):
+    def __init__(self, payload, status_code=200):
         self._payload = payload
+        self.status_code = status_code
 
     def raise_for_status(self):
-        pass
+        if self.status_code >= 400:
+            raise requests.HTTPError(f"{self.status_code}")
 
     def json(self):
         return self._payload
 
 
 class FakeSession:
-    def __init__(self, payload):
+    def __init__(self, payload, status_code=200):
         self.payload = payload
+        self.status_code = status_code
         self.calls = []
 
     def post(self, url, **kwargs):
         self.calls.append((url, kwargs))
-        return FakeResponse(self.payload)
+        return FakeResponse(self.payload, self.status_code)
 
 
 def test_lookup_employer_posts_and_parses():
@@ -148,3 +154,18 @@ def test_lookup_employer_posts_and_parses():
     assert kwargs["files"]["page"] == (None, "1")
     assert kwargs["headers"]["User-Agent"] == "nz-it-jobs-dashboard"
     assert recs[0]["employerName"] == "XERO LIMITED"
+
+
+def test_lookup_no_results_400_returns_empty():
+    body = {"Title": "No Results", "Message": "Your search found no results.", "BackgroundClass": "bg--grey"}
+    assert lookup_employer("Acme", FakeSession(body, 400)) == []
+
+
+def test_lookup_other_400_raises():
+    with pytest.raises(requests.HTTPError):
+        lookup_employer("Acme", FakeSession({"Title": "Bad Request"}, 400))
+
+
+def test_lookup_500_raises():
+    with pytest.raises(requests.HTTPError):
+        lookup_employer("Acme", FakeSession({"Title": "No Results"}, 500))

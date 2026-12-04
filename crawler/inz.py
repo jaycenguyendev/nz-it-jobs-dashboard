@@ -87,6 +87,14 @@ class EmployerCache:
         self._path.write_text(json.dumps(self._data, indent=2, sort_keys=True))
 
 
+def _is_no_results(response) -> bool:
+    try:
+        body = response.json()
+    except ValueError:
+        return False
+    return isinstance(body, dict) and body.get("Title") == "No Results"
+
+
 def lookup_employer(company: str, session) -> list[dict]:
     response = session.post(
         INZ_URL,
@@ -98,5 +106,7 @@ def lookup_employer(company: str, session) -> list[dict]:
         headers={"User-Agent": USER_AGENT},
         timeout=20,
     )
+    if response.status_code == 400 and _is_no_results(response):
+        return []
     response.raise_for_status()
     return parse_inz_response(response.json())
