@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:12:08.914068+00:00",
+  "updated": "2026-12-04T10:20:24.165306+00:00",
   "warnings": [
     "Thiếu Adzuna API key, không lấy tin từ Adzuna"
   ],
@@ -110,21 +110,6 @@
       "recruiter": false
     },
     {
-      "id": "96261959",
-      "source": "seek",
-      "title": "ICT Systems Engineer",
-      "company": "Gentrack",
-      "location": "Auckland CBD, Auckland",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96261959",
-      "posted": "2026-12-02",
-      "status": "accredited",
-      "employer_name": "GENTRACK LIMITED",
-      "expiry": "2028-08-03",
-      "first_seen": "2026-12-04",
-      "recruiter": false
-    },
-    {
       "id": "96240123",
       "source": "seek",
       "title": "Onsite Help Desk Tier 1",
@@ -136,6 +121,21 @@
       "status": "accredited",
       "employer_name": "MOBILE MENTOR LIMITED",
       "expiry": "2027-04-10",
+      "first_seen": "2026-12-04",
+      "recruiter": false
+    },
+    {
+      "id": "96261959",
+      "source": "seek",
+      "title": "ICT Systems Engineer",
+      "company": "Gentrack",
+      "location": "Auckland CBD, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96261959",
+      "posted": "2026-12-02",
+      "status": "accredited",
+      "employer_name": "GENTRACK LIMITED",
+      "expiry": "2028-08-03",
       "first_seen": "2026-12-04",
       "recruiter": false
     },
@@ -1280,6 +1280,21 @@
       "recruiter": false
     },
     {
+      "id": "95798664",
+      "source": "seek",
+      "title": "SOC Analyst - Akld or Wgtn",
+      "company": "Bastion Security Group",
+      "location": "Auckland CBD, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/95798664",
+      "posted": "2026-11-10",
+      "status": "accredited",
+      "employer_name": "BASTION SECURITY GROUP LIMITED",
+      "expiry": "2028-10-08",
+      "first_seen": "2026-12-04",
+      "recruiter": false
+    },
+    {
       "id": "95776109",
       "source": "seek",
       "title": "Data & AI Engineer",
@@ -2345,13 +2360,13 @@
       "recruiter": false
     },
     {
-      "id": "96155247",
+      "id": "96156144",
       "source": "seek",
-      "title": "Cloud Support Engineer (Christchurch)",
+      "title": "Cloud Support Engineer (Hamilton)",
       "company": "Cloudland",
-      "location": "Christchurch Central, Canterbury",
+      "location": "Hamilton Central, Waikato",
       "salary": null,
-      "url": "https://nz.seek.com/job/96155247",
+      "url": "https://nz.seek.com/job/96156144",
       "posted": "2026-11-26",
       "status": "not_found",
       "employer_name": null,
@@ -2360,13 +2375,13 @@
       "recruiter": false
     },
     {
-      "id": "96156144",
+      "id": "96155247",
       "source": "seek",
-      "title": "Cloud Support Engineer (Hamilton)",
+      "title": "Cloud Support Engineer (Christchurch)",
       "company": "Cloudland",
-      "location": "Hamilton Central, Waikato",
+      "location": "Christchurch Central, Canterbury",
       "salary": null,
-      "url": "https://nz.seek.com/job/96156144",
+      "url": "https://nz.seek.com/job/96155247",
       "posted": "2026-11-26",
       "status": "not_found",
       "employer_name": null,
@@ -2637,21 +2652,6 @@
       "location": "Auckland CBD, Auckland",
       "salary": null,
       "url": "https://nz.seek.com/job/96054970",
-      "posted": "2026-11-23",
-      "status": "not_found",
-      "employer_name": null,
-      "expiry": null,
-      "first_seen": "2026-12-04",
-      "recruiter": false
-    },
-    {
-      "id": "96047811",
-      "source": "seek",
-      "title": "Automation Lead & AI Adoption Specialist",
-      "company": "EOS Ecology",
-      "location": "Christchurch Central, Canterbury",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96047811",
       "posted": "2026-11-23",
       "status": "not_found",
       "employer_name": null,
