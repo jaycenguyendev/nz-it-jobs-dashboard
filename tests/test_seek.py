@@ -111,3 +111,8 @@ def test_parse_skips_malformed_items():
     ]
     jobs = parse_seek({"data": bad + [good]})
     assert [j.id for j in jobs] == ["96266615"]
+
+
+def test_parse_null_location_label_becomes_empty():
+    item = dict(FIXTURE["data"][0], locations=[{"label": None}])
+    assert parse_seek({"data": [item]})[0].location == ""

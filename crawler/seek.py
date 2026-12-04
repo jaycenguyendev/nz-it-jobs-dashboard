@@ -24,7 +24,7 @@ def _parse_item(item: dict) -> Job:
         source="seek",
         title=require(item["title"]),
         company=company,
-        location=locations[0].get("label", ""),
+        location=locations[0].get("label") or "",
         salary=item.get("salaryLabel") or None,
         url=JOB_URL.format(id=job_id),
         posted=require(item["listingDate"])[:10],

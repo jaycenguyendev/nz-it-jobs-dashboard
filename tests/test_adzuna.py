@@ -134,3 +134,9 @@ def test_fetch_bad_json_reports_not_ok():
             return BadJson(None)
 
     assert fetch_adzuna("id", "key", Session([])) == ([], False)
+
+
+def test_parse_null_company_and_location_become_empty():
+    item = dict(FIXTURE["results"][0], company={"display_name": None}, location={"display_name": None})
+    job = parse_adzuna({"results": [item]})[0]
+    assert (job.company, job.location) == ("", "")
