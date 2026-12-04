@@ -59,7 +59,8 @@ def test_salary_label_kept_when_present():
 def test_fetch_stops_on_empty_data_and_sleeps_between_pages():
     session = FakeSession([FIXTURE, {"data": []}])
     sleeps = []
-    jobs = fetch_seek(session, sleep=sleeps.append)
+    jobs, ok = fetch_seek(session, sleep=sleeps.append)
+    assert ok
     assert len(jobs) == 2
     assert len(session.calls) == 2
     assert sleeps == [2.0]
@@ -77,13 +78,14 @@ def test_fetch_stops_on_empty_data_and_sleeps_between_pages():
 
 def test_fetch_respects_max_pages():
     session = FakeSession([FIXTURE] * 5)
-    jobs = fetch_seek(session, max_pages=2, sleep=lambda _: None)
+    jobs, ok = fetch_seek(session, max_pages=2, sleep=lambda _: None)
+    assert ok
     assert len(jobs) == 4
     assert len(session.calls) == 2
 
 
 def test_failure_returns_empty():
-    assert fetch_seek(RaisingSession(), sleep=lambda _: None) == []
+    assert fetch_seek(RaisingSession(), sleep=lambda _: None) == ([], False)
 
 
 def test_failure_keeps_collected_jobs():
@@ -93,5 +95,19 @@ def test_failure_keeps_collected_jobs():
                 raise RuntimeError("boom")
             return super().get(url, **kwargs)
 
-    jobs = fetch_seek(Flaky([FIXTURE]), sleep=lambda _: None)
+    jobs, ok = fetch_seek(Flaky([FIXTURE]), sleep=lambda _: None)
     assert len(jobs) == 2
+    assert not ok
+
+
+def test_parse_skips_malformed_items():
+    good = FIXTURE["data"][0]
+    bad = [
+        {k: v for k, v in good.items() if k != "id"},
+        dict(good, title=None),
+        {k: v for k, v in good.items() if k != "listingDate"},
+        dict(good, locations="oops"),
+        None,
+    ]
+    jobs = parse_seek({"data": bad + [good]})
+    assert [j.id for j in jobs] == ["96266615"]

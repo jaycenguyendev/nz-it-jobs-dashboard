@@ -101,15 +101,11 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     session = requests.Session()
 
-    jobs: list[Job] = []
-    try:
-        jobs += fetch_adzuna(
-            os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY"), session
-        )
-    except Exception:
-        log.exception("Adzuna fetch failed; continuing without it")
+    jobs, _ = fetch_adzuna(
+        os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY"), session
+    )
     if os.environ.get("ENABLE_SEEK") == "1":
-        jobs += fetch_seek(session)
+        jobs += fetch_seek(session)[0]
 
     cache = _load_cache(CACHE_PATH)
 
