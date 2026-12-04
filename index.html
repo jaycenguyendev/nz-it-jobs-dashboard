@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Việc làm IT tại NZ - Nhà tuyển dụng có thể bảo lãnh visa</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --text: #1c2430;
+  --muted: #5f6b7a;
+  --border: #dde2e8;
+  --accent: #1f6feb;
+  --ok-bg: #dcf5e3; --ok-fg: #14602b;
+  --warn-bg: #fff0c9; --warn-fg: #7a5200;
+  --bad-bg: #fde2e2; --bad-fg: #8f1d1d;
+  --new-bg: #e3edff; --new-fg: #1b4fb3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141a;
+    --surface: #182029;
+    --text: #e6ebf1;
+    --muted: #93a0b0;
+    --border: #2a3542;
+    --accent: #6ea8ff;
+    --ok-bg: #173a24; --ok-fg: #8ee0a8;
+    --warn-bg: #43350f; --warn-fg: #f2cf7a;
+    --bad-bg: #44191b; --bad-fg: #f1a1a1;
+    --new-bg: #1b2f55; --new-fg: #9cc2ff;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: hidden; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+}
+main { max-width: 1100px; margin: 0 auto; padding: 20px 16px 48px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+.updated { color: var(--muted); font-size: .9rem; margin: 0 0 12px; }
+.note {
+  background: var(--warn-bg); color: var(--warn-fg);
+  border-radius: 8px; padding: 10px 14px; margin: 0 0 16px; font-size: .92rem;
+}
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+.stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.stat b { display: block; font-size: 1.6rem; line-height: 1.2; }
+.stat span { color: var(--muted); font-size: .85rem; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.filters select, .filters input {
+  font: inherit; color: var(--text); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; min-width: 0;
+}
+.filters input { flex: 1 1 200px; }
+.count { color: var(--muted); font-size: .9rem; margin: 0 0 8px; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; font-size: .92rem; overflow-wrap: anywhere; }
+th { color: var(--muted); font-weight: 600; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
+tr:last-child td { border-bottom: 0; }
+a { color: var(--accent); }
+td.title a { font-weight: 600; text-decoration: none; }
+td.title a:hover { text-decoration: underline; }
+.badge { display: inline-block; border-radius: 999px; padding: 2px 9px; font-size: .8rem; font-weight: 600; white-space: nowrap; }
+.badge.accredited { background: var(--ok-bg); color: var(--ok-fg); }
+.badge.check { background: var(--warn-bg); color: var(--warn-fg); }
+.badge.not_found { background: var(--bad-bg); color: var(--bad-fg); }
+.badge.new { background: var(--new-bg); color: var(--new-fg); margin-left: 6px; }
+.sub { display: block; color: var(--muted); font-size: .8rem; margin-top: 3px; }
+.empty { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 32px 16px; text-align: center; color: var(--muted); }
+@media (max-width: 720px) {
+  .stats { grid-template-columns: 1fr; }
+  thead { display: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  table { background: none; border: 0; }
+  tr { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; margin-bottom: 10px; }
+  td { border: 0; padding: 3px 0; }
+  td[data-label]::before { content: attr(data-label) ": "; color: var(--muted); font-size: .8rem; }
+  td.title { font-size: 1rem; }
+  td.title::before { content: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>Việc làm IT tại New Zealand</h1>
+  <p class="updated" id="updated"></p>
+  <p class="note">Tin do công ty tuyển dụng trung gian (recruiter) đăng sẽ được tra theo tên recruiter, nên có thể hiện ❌ dù công ty tuyển thật có accredited — hãy tự kiểm tra lại.</p>
+
+  <div id="app" hidden>
+    <section class="stats">
+      <div class="stat"><b id="statTotal">0</b><span>Tổng số tin</span></div>
+      <div class="stat"><b id="statAccredited">0</b><span>Tin của công ty accredited</span></div>
+      <div class="stat"><b id="statNew">0</b><span>Mới hôm nay</span></div>
+    </section>
+
+    <section class="filters">
+      <select id="fStatus" aria-label="Trạng thái">
+        <option value="accredited" selected>Chỉ accredited ✅</option>
+        <option value="all">Tất cả</option>
+        <option value="check">⚠️ Cần kiểm tra</option>
+        <option value="not_found">❌ Không có trong danh sách</option>
+      </select>
+      <select id="fSource" aria-label="Nguồn">
+        <option value="">Mọi nguồn</option>
+      </select>
+      <select id="fCity" aria-label="Thành phố">
+        <option value="">Mọi thành phố</option>
+      </select>
+      <input id="fText" type="search" placeholder="Tìm theo chức danh hoặc công ty" aria-label="Tìm kiếm">
+    </section>
+
+    <p class="count" id="count"></p>
+    <div id="empty" class="empty" hidden>Không có tin nào khớp bộ lọc.</div>
+    <table id="table">
+      <thead>
+        <tr><th>Chức danh</th><th>Công ty</th><th>Địa điểm</th><th>Lương</th><th>Nguồn</th><th>Visa</th><th>Ngày thấy</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div id="nodata" class="empty" hidden>Chưa có dữ liệu</div>
+</main>
+
+<script>
+(function () {
+  var STATUS = {
+    accredited: { icon: "✅", label: "Accredited" },
+    check: { icon: "⚠️", label: "Cần kiểm tra" },
+    not_found: { icon: "❌", label: "Không có trong danh sách" }
+  };
+  var SOURCE_LABEL = { seek: "Seek", adzuna: "Adzuna" };
+  var jobs = [];
+  var todayStr = "";
+  var $ = function (id) { return document.getElementById(id); };
+
+  function cityOf(location) {
+    if (!location) return "";
+    var parts = String(location).split(",");
+    return parts[parts.length - 1].trim() || String(location).trim();
+  }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function safeUrl(u) {
+    try {
+      var p = new URL(u, location.href);
+      return p.protocol === "http:" || p.protocol === "https:" ? p.href : null;
+    } catch (e) { return null; }
+  }
+
+  function formatUpdated(iso) {
+    var d = new Date(iso);
+    if (isNaN(d)) return "";
+    return new Intl.DateTimeFormat("vi-VN", {
+      timeZone: "Asia/Ho_Chi_Minh", dateStyle: "medium", timeStyle: "short"
+    }).format(d) + " (giờ Việt Nam)";
+  }
+
+  function showNoData() {
+    $("app").hidden = true;
+    $("nodata").hidden = false;
+  }
+
+  function fillSelect(sel, values, labelFn) {
+    values.forEach(function (v) {
+      var o = el("option", null, labelFn ? labelFn(v) : v);
+      o.value = v;
+      sel.appendChild(o);
+    });
+  }
+
+  function matches(j) {
+    var st = $("fStatus").value, src = $("fSource").value, city = $("fCity").value;
+    var q = $("fText").value.trim().toLowerCase();
+    if (st !== "all" && j.status !== st) return false;
+    if (src && j.source !== src) return false;
+    if (city && cityOf(j.location) !== city) return false;
+    if (q && (String(j.title || "") + " " + String(j.company || "")).toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  }
+
+  function buildRow(j) {
+    var tr = document.createElement("tr");
+
+    var tdTitle = el("td", "title");
+    var href = safeUrl(j.url);
+    if (href) {
+      var a = el("a", null, j.title || "(không có tiêu đề)");
+      a.href = href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      tdTitle.appendChild(a);
+    } else {
+      tdTitle.textContent = j.title || "(không có tiêu đề)";
+    }
+    tr.appendChild(tdTitle);
+
+    var tdCompany = el("td", null, j.company || "");
+    tdCompany.dataset.label = "Công ty";
+    tr.appendChild(tdCompany);
+
+    var tdLoc = el("td", null, j.location || "");
+    tdLoc.dataset.label = "Địa điểm";
+    tr.appendChild(tdLoc);
+
+    var tdSalary = el("td", null, j.salary || "—");
+    tdSalary.dataset.label = "Lương";
+    tr.appendChild(tdSalary);
+
+    var tdSrc = el("td", null, SOURCE_LABEL[j.source] || j.source || "");
+    tdSrc.dataset.label = "Nguồn";
+    tr.appendChild(tdSrc);
+
+    var tdStatus = el("td");
+    tdStatus.dataset.label = "Visa";
+    var st = STATUS[j.status] || STATUS.not_found;
+    var badge = el("span", "badge " + (STATUS[j.status] ? j.status : "not_found"), st.icon + " " + st.label);
+    tdStatus.appendChild(badge);
+    if ((j.status === "accredited" || j.status === "check") && j.employer_name) {
+      var tip = j.employer_name + (j.expiry ? " — Công nhận đến " + j.expiry : "");
+      badge.title = tip;
+      var sub = el("span", "sub", j.employer_name);
+      tdStatus.appendChild(sub);
+      if (j.expiry) tdStatus.appendChild(el("span", "sub", "Công nhận đến " + j.expiry));
+    }
+    tr.appendChild(tdStatus);
+
+    var tdSeen = el("td", null, j.first_seen || "");
+    tdSeen.dataset.label = "Thấy lần đầu";
+    if (j.first_seen && j.first_seen === todayStr) tdSeen.appendChild(el("span", "badge new", "Mới"));
+    tr.appendChild(tdSeen);
+
+    return tr;
+  }
+
+  function render() {
+    var list = jobs.filter(matches);
+    var frag = document.createDocumentFragment();
+    list.forEach(function (j) { frag.appendChild(buildRow(j)); });
+    var body = $("rows");
+    body.textContent = "";
+    body.appendChild(frag);
+    $("count").textContent = "Hiển thị " + list.length + " / " + jobs.length + " tin";
+    $("empty").hidden = list.length > 0;
+    $("table").hidden = list.length === 0;
+  }
+
+  function init(data) {
+    if (!data || !Array.isArray(data.jobs) || data.jobs.length === 0) return showNoData();
+    jobs = data.jobs;
+    todayStr = typeof data.updated === "string" ? data.updated.slice(0, 10) : "";
+    var formatted = data.updated ? formatUpdated(data.updated) : "";
+    $("updated").textContent = formatted ? "Cập nhật lúc " + formatted : "";
+
+    $("statTotal").textContent = jobs.length;
+    $("statAccredited").textContent = jobs.filter(function (j) { return j.status === "accredited"; }).length;
+    $("statNew").textContent = jobs.filter(function (j) { return j.first_seen && j.first_seen === todayStr; }).length;
+
+    var sources = [], cities = [];
+    jobs.forEach(function (j) {
+      if (j.source && sources.indexOf(j.source) === -1) sources.push(j.source);
+      var c = cityOf(j.location);
+      if (c && cities.indexOf(c) === -1) cities.push(c);
+    });
+    sources.sort();
+    cities.sort(function (a, b) { return a.localeCompare(b); });
+    fillSelect($("fSource"), sources, function (s) { return SOURCE_LABEL[s] || s; });
+    fillSelect($("fCity"), cities);
+
+    ["fStatus", "fSource", "fCity"].forEach(function (id) { $(id).addEventListener("change", render); });
+    $("fText").addEventListener("input", render);
+
+    $("app").hidden = false;
+    render();
+  }
+
+  fetch("data/jobs.json", { cache: "no-store" })
+    .then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    })
+    .then(init)
+    .catch(showNoData);
+})();
+</script>
+</body>
+</html>
