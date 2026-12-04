@@ -1,0 +1,1034 @@
+{
+  "aderant": {
+    "checked": "2026-12-04T09:51:01.732235+00:00",
+    "employer_name": "ADERANT LEGAL HOLDINGS (NZ) ULC",
+    "expiry": "2027-11-13",
+    "status": "check"
+  },
+  "advanced networks group": {
+    "checked": "2026-12-04T10:12:52.954038+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "affco": {
+    "checked": "2026-12-04T09:52:10.876168+00:00",
+    "employer_name": "AFFCO NEW ZEALAND LIMITED",
+    "expiry": "2028-08-21",
+    "status": "accredited"
+  },
+  "airways": {
+    "checked": "2026-12-04T09:49:45.686372+00:00",
+    "employer_name": "AIRWAYS CORPORATION OF NEW ZEALAND LIMITED",
+    "expiry": "2028-09-11",
+    "status": "accredited"
+  },
+  "allevia hospitals": {
+    "checked": "2026-12-04T09:52:16.825348+00:00",
+    "employer_name": "THE ASCOT HOSPITAL & CLINICS LIMITED",
+    "expiry": "2028-07-13",
+    "status": "accredited"
+  },
+  "alliance group": {
+    "checked": "2026-12-04T09:49:42.439401+00:00",
+    "employer_name": "ALLIANCE GROUP LIMITED",
+    "expiry": "2028-08-28",
+    "status": "accredited"
+  },
+  "alpine spas": {
+    "checked": "2026-12-04T10:13:13.147392+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "amplifon": {
+    "checked": "2026-12-04T09:52:31.071811+00:00",
+    "employer_name": "AMPLIFON NZ LIMITED",
+    "expiry": "2028-05-04",
+    "status": "accredited"
+  },
+  "aply": {
+    "checked": "2026-12-04T10:13:48.236220+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "asb bank": {
+    "checked": "2026-12-04T09:51:09.612652+00:00",
+    "employer_name": "ASB BANK LIMITED",
+    "expiry": "2028-05-01",
+    "status": "accredited"
+  },
+  "assa abloy": {
+    "checked": "2026-12-04T09:51:03.349503+00:00",
+    "employer_name": "ASSA ABLOY NEW ZEALAND LIMITED",
+    "expiry": "2027-05-28",
+    "status": "accredited"
+  },
+  "assesshr": {
+    "checked": "2026-12-04T10:12:50.193655+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "assurity consulting": {
+    "checked": "2026-12-04T09:53:14.425045+00:00",
+    "employer_name": "ASSURITY CONSULTING LIMITED",
+    "expiry": "2027-04-11",
+    "status": "accredited"
+  },
+  "auckland council": {
+    "checked": "2026-12-04T09:49:07.312443+00:00",
+    "employer_name": "Auckland Council",
+    "expiry": "2028-06-08",
+    "status": "accredited"
+  },
+  "auckland grammar school": {
+    "checked": "2026-12-04T09:48:54.582106+00:00",
+    "employer_name": "The Auckland Grammar School Board",
+    "expiry": "2028-06-30",
+    "status": "accredited"
+  },
+  "australian office of parliamentary counsel": {
+    "checked": "2026-12-04T10:12:26.075419+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "avanti finance": {
+    "checked": "2026-12-04T09:50:02.510303+00:00",
+    "employer_name": "AVANTI FINANCE LIMITED",
+    "expiry": "2027-09-18",
+    "status": "accredited"
+  },
+  "banzpay technology": {
+    "checked": "2026-12-04T09:51:42.092688+00:00",
+    "employer_name": "BANZPAY TECHNOLOGY LIMITED",
+    "expiry": "2028-09-22",
+    "status": "accredited"
+  },
+  "bastion security group": {
+    "checked": "2026-12-04T09:50:58.602486+00:00",
+    "employer_name": "BASTION SECURITY GROUP LIMITED",
+    "expiry": "2028-10-08",
+    "status": "accredited"
+  },
+  "bethlehem college": {
+    "checked": "2026-12-04T09:49:57.465291+00:00",
+    "employer_name": "The Bethlehem College Board",
+    "expiry": "2027-05-26",
+    "status": "accredited"
+  },
+  "beyond recruitment": {
+    "checked": "2026-12-04T10:13:31.467671+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "blue horizon ai": {
+    "checked": "2026-12-04T10:12:34.436198+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "bluechip infotech": {
+    "checked": "2026-12-04T09:53:04.118336+00:00",
+    "employer_name": "BLUECHIP INFOTECH NEW ZEALAND LIMITED",
+    "expiry": "2027-02-18",
+    "status": "accredited"
+  },
+  "cello group": {
+    "checked": "2026-12-04T09:50:50.205859+00:00",
+    "employer_name": "CELLO GROUP LIMITED",
+    "expiry": "2027-06-23",
+    "status": "accredited"
+  },
+  "cervin holdings": {
+    "checked": "2026-12-04T10:13:22.954601+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "chapman tripp": {
+    "checked": "2026-12-04T09:50:28.047340+00:00",
+    "employer_name": "CHAPMAN TRIPP LIMITED",
+    "expiry": "2028-06-24",
+    "status": "accredited"
+  },
+  "cloudland": {
+    "checked": "2026-12-04T10:12:40.244621+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "cognex": {
+    "checked": "2026-12-04T09:52:44.530018+00:00",
+    "employer_name": "COGNEX SERVICE LIMITED",
+    "expiry": "2027-03-31",
+    "status": "check"
+  },
+  "comrad": {
+    "checked": "2026-12-04T10:12:30.297117+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "contrast technologies": {
+    "checked": "2026-12-04T10:12:31.688027+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "cottonsoft": {
+    "checked": "2026-12-04T09:48:49.279161+00:00",
+    "employer_name": "COTTONSOFT LIMITED",
+    "expiry": "2028-11-19",
+    "status": "accredited"
+  },
+  "crown equipment": {
+    "checked": "2026-12-04T09:50:18.925565+00:00",
+    "employer_name": "CROWN EQUIPMENT LIMITED",
+    "expiry": "2028-07-16",
+    "status": "accredited"
+  },
+  "cyclone": {
+    "checked": "2026-12-04T10:12:16.172989+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "dairy goat co op": {
+    "checked": "2026-12-04T10:13:53.946845+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "deloitte": {
+    "checked": "2026-12-04T09:50:10.441984+00:00",
+    "employer_name": "Deloitte Trading Trust",
+    "expiry": "2028-07-14",
+    "status": "accredited"
+  },
+  "desertfire online": {
+    "checked": "2026-12-04T10:14:06.624718+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "digital garage": {
+    "checked": "2026-12-04T10:12:27.464300+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "diocesan school for girls": {
+    "checked": "2026-12-04T09:50:09.074766+00:00",
+    "employer_name": "DIOCESAN SCHOOL FOR GIRLS",
+    "expiry": "2028-07-15",
+    "status": "accredited"
+  },
+  "eagle technology": {
+    "checked": "2026-12-04T10:13:42.637954+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "electoral commission": {
+    "checked": "2026-12-04T10:12:13.433355+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "electronet": {
+    "checked": "2026-12-04T09:48:31.532493+00:00",
+    "employer_name": "ELECTRONET SERVICES LIMITED",
+    "expiry": "2028-09-23",
+    "status": "check"
+  },
+  "elephant bytes": {
+    "checked": "2026-12-04T10:13:38.503945+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "emrec": {
+    "checked": "2026-12-04T09:51:38.698862+00:00",
+    "employer_name": "EMREC LIMITED",
+    "expiry": "2027-02-23",
+    "status": "accredited"
+  },
+  "entec services": {
+    "checked": "2026-12-04T09:51:20.886725+00:00",
+    "employer_name": "ENTEC SERVICES LIMITED",
+    "expiry": "2028-03-23",
+    "status": "accredited"
+  },
+  "eos ecology": {
+    "checked": "2026-12-04T10:14:19.250433+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "epay": {
+    "checked": "2026-12-04T10:13:08.110428+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "eq consultants": {
+    "checked": "2026-12-04T10:13:45.446753+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "equinox it": {
+    "checked": "2026-12-04T10:14:03.760746+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "eroad": {
+    "checked": "2026-12-04T09:51:15.984591+00:00",
+    "employer_name": "EROAD LIMITED",
+    "expiry": "2028-08-10",
+    "status": "accredited"
+  },
+  "evolve recruitment group": {
+    "checked": "2026-12-04T10:12:45.976090+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "excel refrigeration": {
+    "checked": "2026-12-04T10:12:24.626814+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "figtree solutions": {
+    "checked": "2026-12-04T10:12:28.820836+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "first focus it": {
+    "checked": "2026-12-04T09:51:25.844906+00:00",
+    "employer_name": "FIRST FOCUS IT (NZ) LIMITED",
+    "expiry": "2028-08-06",
+    "status": "accredited"
+  },
+  "flicket": {
+    "checked": "2026-12-04T10:13:58.121910+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "foodstuffs north island": {
+    "checked": "2026-12-04T09:51:00.075482+00:00",
+    "employer_name": "FOODSTUFFS NORTH ISLAND LIMITED",
+    "expiry": "2028-07-01",
+    "status": "accredited"
+  },
+  "forsyth barr": {
+    "checked": "2026-12-04T10:13:02.394640+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "fortifyit": {
+    "checked": "2026-12-04T10:12:33.079072+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "foundation partners": {
+    "checked": "2026-12-04T10:13:06.523733+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "gallagher group": {
+    "checked": "2026-12-04T09:52:15.245795+00:00",
+    "employer_name": "GALLAGHER GROUP LIMITED",
+    "expiry": "2028-04-02",
+    "status": "accredited"
+  },
+  "gambit recruitment": {
+    "checked": "2026-12-04T10:12:44.567845+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "gentrack": {
+    "checked": "2026-12-04T09:48:46.258190+00:00",
+    "employer_name": "GENTRACK LIMITED",
+    "expiry": "2028-08-03",
+    "status": "accredited"
+  },
+  "green by nature": {
+    "checked": "2026-12-04T09:49:14.849101+00:00",
+    "employer_name": "GREEN BY NATURE NZ LIMITED",
+    "expiry": "2028-08-19",
+    "status": "accredited"
+  },
+  "grinding gear games": {
+    "checked": "2026-12-04T09:48:23.976850+00:00",
+    "employer_name": "GRINDING GEAR GAMES LIMITED",
+    "expiry": "2028-06-08",
+    "status": "accredited"
+  },
+  "halls logistics": {
+    "checked": "2026-12-04T10:13:37.130232+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "halter": {
+    "checked": "2026-12-04T09:51:14.560284+00:00",
+    "employer_name": "HALTER LIMITED",
+    "expiry": "2028-04-28",
+    "status": "accredited"
+  },
+  "harrison bloy": {
+    "checked": "2026-12-04T10:12:55.751799+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "harvey norman": {
+    "checked": "2026-12-04T10:13:05.135844+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "hawke s bay regional council": {
+    "checked": "2026-12-04T09:51:13.203635+00:00",
+    "employer_name": "Hawke's Bay Regional Council",
+    "expiry": "2028-04-24",
+    "status": "accredited"
+  },
+  "hcltech": {
+    "checked": "2026-12-04T10:13:09.508730+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "hosper": {
+    "checked": "2026-12-04T10:13:39.884324+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "humankind": {
+    "checked": "2026-12-04T10:13:11.339597+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "institute for earth science": {
+    "checked": "2026-12-04T09:51:06.566075+00:00",
+    "employer_name": "NEW ZEALAND INSTITUTE FOR EARTH SCIENCE LIMITED",
+    "expiry": "2028-05-27",
+    "status": "accredited"
+  },
+  "intelliworx": {
+    "checked": "2026-12-04T10:13:14.514423+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "intercoll services": {
+    "checked": "2026-12-04T09:49:35.679200+00:00",
+    "employer_name": "INTERCOLL SERVICES LIMITED",
+    "expiry": "2028-05-20",
+    "status": "accredited"
+  },
+  "isometric solutions": {
+    "checked": "2026-12-04T10:12:35.887042+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "it360": {
+    "checked": "2026-12-04T09:48:26.937297+00:00",
+    "employer_name": "IT360 LIMITED",
+    "expiry": "2027-01-29",
+    "status": "accredited"
+  },
+  "jade software corporation": {
+    "checked": "2026-12-04T09:52:09.298221+00:00",
+    "employer_name": "JADE SOFTWARE CORPORATION LIMITED",
+    "expiry": "2028-05-13",
+    "status": "accredited"
+  },
+  "kami": {
+    "checked": "2026-12-04T10:13:52.429718+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "kauri park nurseries": {
+    "checked": "2026-12-04T10:13:28.663069+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "king co": {
+    "checked": "2026-12-04T10:13:35.718174+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "kings recruitment": {
+    "checked": "2026-12-04T10:13:20.129133+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "kuehne nagel": {
+    "checked": "2026-12-04T10:12:47.410916+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "ld recruit": {
+    "checked": "2026-12-04T10:12:14.788647+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "les mills": {
+    "checked": "2026-12-04T09:52:06.102603+00:00",
+    "employer_name": "LES MILLS NEW ZEALAND LIMITED",
+    "expiry": "2027-01-27",
+    "status": "accredited"
+  },
+  "linearstack": {
+    "checked": "2026-12-04T09:52:58.815902+00:00",
+    "employer_name": "LINEARSTACK NZ LIMITED",
+    "expiry": "2027-09-10",
+    "status": "accredited"
+  },
+  "livestock improvement corporation": {
+    "checked": "2026-12-04T10:14:20.656860+00:00",
+    "employer_name": "LIVESTOCK IMPROVEMENT CORPORATION LIMITED",
+    "expiry": "2028-06-22",
+    "status": "accredited"
+  },
+  "lodestone energy": {
+    "checked": "2026-12-04T10:13:56.731881+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "luma analytics": {
+    "checked": "2026-12-04T09:51:51.745950+00:00",
+    "employer_name": "LUMA ANALYTICS LIMITED",
+    "expiry": "2028-09-03",
+    "status": "accredited"
+  },
+  "manage my health": {
+    "checked": "2026-12-04T10:13:59.519685+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "manulife": {
+    "checked": "2026-12-04T10:14:13.946430+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "massey university": {
+    "checked": "2026-12-04T09:50:43.359459+00:00",
+    "employer_name": "Massey University",
+    "expiry": "2028-07-14",
+    "status": "accredited"
+  },
+  "medical assurance society": {
+    "checked": "2026-12-04T10:13:25.835426+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "mg fresh produce group": {
+    "checked": "2026-12-04T10:13:30.097667+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "milestone information technology": {
+    "checked": "2026-12-04T10:12:19.111162+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "mitoq": {
+    "checked": "2026-12-04T09:52:36.505580+00:00",
+    "employer_name": "MITOQ LIMITED",
+    "expiry": "2028-07-24",
+    "status": "accredited"
+  },
+  "moana": {
+    "checked": "2026-12-04T10:14:15.321820+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "mobile mentor": {
+    "checked": "2026-12-04T09:48:50.889738+00:00",
+    "employer_name": "MOBILE MENTOR LIMITED",
+    "expiry": "2027-04-10",
+    "status": "accredited"
+  },
+  "napier city council": {
+    "checked": "2026-12-04T09:53:19.134745+00:00",
+    "employer_name": "Napier City Council",
+    "expiry": "2028-08-25",
+    "status": "accredited"
+  },
+  "new era technology": {
+    "checked": "2026-12-04T10:13:03.748812+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "nga mataapuna oranga": {
+    "checked": "2026-12-04T10:12:10.585896+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "nobleprog": {
+    "checked": "2026-12-04T09:50:21.402686+00:00",
+    "employer_name": "NOBLEPROG NZ LIMITED",
+    "expiry": "2027-11-30",
+    "status": "accredited"
+  },
+  "nodero": {
+    "checked": "2026-12-04T10:14:16.780834+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "northpower": {
+    "checked": "2026-12-04T09:52:24.645917+00:00",
+    "employer_name": "NORTHPOWER LIMITED",
+    "expiry": "2028-05-28",
+    "status": "accredited"
+  },
+  "nv play": {
+    "checked": "2026-12-04T10:14:05.265348+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "onereg": {
+    "checked": "2026-12-04T09:48:33.165534+00:00",
+    "employer_name": "ONEREG LIMITED",
+    "expiry": "2027-09-11",
+    "status": "accredited"
+  },
+  "optimyze business solutions": {
+    "checked": "2026-12-04T10:12:23.260507+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "ostitech": {
+    "checked": "2026-12-04T10:13:18.674246+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "outerdawn": {
+    "checked": "2026-12-04T09:51:54.732404+00:00",
+    "employer_name": "OUTERDAWN LIMITED",
+    "expiry": "2028-07-17",
+    "status": "accredited"
+  },
+  "pasefika family health group": {
+    "checked": "2026-12-04T09:49:16.876879+00:00",
+    "employer_name": "PASEFIKA FAMILY HEALTH GROUP LIMITED",
+    "expiry": "2028-09-22",
+    "status": "accredited"
+  },
+  "perpetual guardian": {
+    "checked": "2026-12-04T09:52:52.637032+00:00",
+    "employer_name": "PERPETUAL TRUST LIMITED",
+    "expiry": "2027-07-03",
+    "status": "accredited"
+  },
+  "philip morris international": {
+    "checked": "2026-12-04T10:14:08.059398+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "placeme it recruitment": {
+    "checked": "2026-12-04T09:50:40.199010+00:00",
+    "employer_name": "PLACEME IT RECRUITMENT LIMITED",
+    "expiry": "2027-10-16",
+    "status": "accredited"
+  },
+  "plumbers gasfitters drainlayers board": {
+    "checked": "2026-12-04T10:12:58.494621+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "plumbline": {
+    "checked": "2026-12-04T10:13:32.915333+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "pmo people": {
+    "checked": "2026-12-04T10:12:43.139317+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "podcom": {
+    "checked": "2026-12-04T09:50:23.060212+00:00",
+    "employer_name": "PODCOM LIMITED",
+    "expiry": "2027-07-14",
+    "status": "accredited"
+  },
+  "potentia": {
+    "checked": "2026-12-04T09:50:00.753459+00:00",
+    "employer_name": "INNATE POTENTIAL LIMITED",
+    "expiry": "2027-11-10",
+    "status": "check"
+  },
+  "powerco": {
+    "checked": "2026-12-04T09:50:35.257458+00:00",
+    "employer_name": "POWERCO LIMITED",
+    "expiry": "2028-07-09",
+    "status": "accredited"
+  },
+  "precision farming": {
+    "checked": "2026-12-04T10:14:10.869663+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "px solar": {
+    "checked": "2026-12-04T10:13:34.286800+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "qualifications authority": {
+    "checked": "2026-12-04T09:52:18.452969+00:00",
+    "employer_name": "New Zealand Qualifications Authority",
+    "expiry": "2028-10-20",
+    "status": "accredited"
+  },
+  "randstad": {
+    "checked": "2026-12-04T10:13:15.911836+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "realty group": {
+    "checked": "2026-12-04T09:49:54.158709+00:00",
+    "employer_name": "CENTRAL REALTY GROUP LIMITED",
+    "expiry": "2027-10-14",
+    "status": "check"
+  },
+  "reliance transport": {
+    "checked": "2026-12-04T09:52:01.331600+00:00",
+    "employer_name": "RELIANCE TRANSPORT LIMITED",
+    "expiry": "2028-06-08",
+    "status": "accredited"
+  },
+  "riverlea group": {
+    "checked": "2026-12-04T09:49:09.021698+00:00",
+    "employer_name": "RIVERLEA GROUP LIMITED",
+    "expiry": "2027-06-12",
+    "status": "accredited"
+  },
+  "robert half": {
+    "checked": "2026-12-04T09:50:55.046130+00:00",
+    "employer_name": "ROBERT HALF NEW ZEALAND LIMITED",
+    "expiry": "2028-05-21",
+    "status": "accredited"
+  },
+  "robert walters": {
+    "checked": "2026-12-04T09:48:42.802815+00:00",
+    "employer_name": "ROBERT WALTERS NEW ZEALAND LIMITED",
+    "expiry": "2028-03-31",
+    "status": "accredited"
+  },
+  "rocket lab": {
+    "checked": "2026-12-04T09:49:55.578821+00:00",
+    "employer_name": "ROCKET LAB GLOBAL SERVICES, LLC",
+    "expiry": "2028-11-04",
+    "status": "accredited"
+  },
+  "rwa people": {
+    "checked": "2026-12-04T10:12:38.759570+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "s stock exchange": {
+    "checked": "2026-12-04T10:13:24.354179+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "search recruitment": {
+    "checked": "2026-12-04T10:13:41.267478+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "selwyn water": {
+    "checked": "2026-12-04T10:12:51.585351+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "sempre technologies": {
+    "checked": "2026-12-04T10:13:21.559665+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "seqel": {
+    "checked": "2026-12-04T10:12:37.372562+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "sitehost": {
+    "checked": "2026-12-04T10:12:48.798616+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "smartrak": {
+    "checked": "2026-12-04T10:13:27.236144+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "solution squad": {
+    "checked": "2026-12-04T10:12:12.023187+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "spark": {
+    "checked": "2026-12-04T09:51:53.120265+00:00",
+    "employer_name": "SPARK NEW ZEALAND TRADING LIMITED",
+    "expiry": "2027-07-09",
+    "status": "check"
+  },
+  "sprout group": {
+    "checked": "2026-12-04T10:14:02.367741+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "starfish consulting": {
+    "checked": "2026-12-04T10:13:55.342110+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "super liquor": {
+    "checked": "2026-12-04T09:49:18.593313+00:00",
+    "employer_name": "A AND L (2027) LIMITED",
+    "expiry": "2027-11-26",
+    "status": "check"
+  },
+  "tait communications": {
+    "checked": "2026-12-04T09:52:50.868638+00:00",
+    "employer_name": "TAIT INTERNATIONAL LIMITED",
+    "expiry": "2028-05-21",
+    "status": "accredited"
+  },
+  "talegent": {
+    "checked": "2026-12-04T09:52:34.892883+00:00",
+    "employer_name": "TALEGENT LP",
+    "expiry": "2027-10-06",
+    "status": "accredited"
+  },
+  "talent evolved": {
+    "checked": "2026-12-04T10:12:54.360475+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "talent link": {
+    "checked": "2026-12-04T10:13:44.044435+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "taupo district council": {
+    "checked": "2026-12-04T09:52:19.823023+00:00",
+    "employer_name": "Taupo District Council",
+    "expiry": "2028-08-11",
+    "status": "accredited"
+  },
+  "tauranga city council": {
+    "checked": "2026-12-04T09:51:37.103647+00:00",
+    "employer_name": "Tauranga City Council",
+    "expiry": "2028-07-24",
+    "status": "accredited"
+  },
+  "te wananga o aotearoa": {
+    "checked": "2026-12-04T10:12:20.490237+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "tenzing": {
+    "checked": "2026-12-04T09:52:23.056013+00:00",
+    "employer_name": "TENZING LIMITED",
+    "expiry": "2028-06-18",
+    "status": "accredited"
+  },
+  "tertiary education commission": {
+    "checked": "2026-12-04T09:50:36.862570+00:00",
+    "employer_name": "Tertiary Education Commission",
+    "expiry": "2027-01-28",
+    "status": "accredited"
+  },
+  "thankyou payroll": {
+    "checked": "2026-12-04T10:14:09.412903+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "the drug detection agency": {
+    "checked": "2026-12-04T10:13:17.278791+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "the people place": {
+    "checked": "2026-12-04T10:12:57.110214+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "the pure food co": {
+    "checked": "2026-12-04T09:50:05.794967+00:00",
+    "employer_name": "THE PURE FOOD CO LIMITED",
+    "expiry": "2028-10-21",
+    "status": "accredited"
+  },
+  "three60 consult": {
+    "checked": "2026-12-04T10:13:50.998265+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "todd group": {
+    "checked": "2026-12-04T10:13:49.594554+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "tr group": {
+    "checked": "2026-12-04T10:13:46.829259+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "transpower": {
+    "checked": "2026-12-04T09:51:30.733459+00:00",
+    "employer_name": "TRANSPOWER NEW ZEALAND LIMITED",
+    "expiry": "2028-07-22",
+    "status": "accredited"
+  },
+  "tsb": {
+    "checked": "2026-12-04T09:52:12.270156+00:00",
+    "employer_name": "TSB BANK LIMITED",
+    "expiry": "2028-03-20",
+    "status": "accredited"
+  },
+  "tuhoe trust": {
+    "checked": "2026-12-04T10:12:21.898780+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "tvnz": {
+    "checked": "2026-12-04T10:12:59.854289+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "umbrellar technology group": {
+    "checked": "2026-12-04T10:12:17.616361+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "university of auckland": {
+    "checked": "2026-12-04T09:51:46.882250+00:00",
+    "employer_name": "University of Auckland",
+    "expiry": "2028-03-31",
+    "status": "accredited"
+  },
+  "utility fleet vehicles": {
+    "checked": "2026-12-04T10:14:12.263155+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "victoria fletcher consulting": {
+    "checked": "2026-12-04T10:14:00.925882+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "watercare": {
+    "checked": "2026-12-04T09:51:56.363437+00:00",
+    "employer_name": "WATERCARE SERVICES LIMITED",
+    "expiry": "2028-04-29",
+    "status": "accredited"
+  },
+  "wel networks": {
+    "checked": "2026-12-04T09:51:43.724077+00:00",
+    "employer_name": "WEL NETWORKS LIMITED",
+    "expiry": "2028-09-01",
+    "status": "accredited"
+  },
+  "whakatane mill": {
+    "checked": "2026-12-04T09:49:52.514536+00:00",
+    "employer_name": "WHAKATANE MILL LIMITED",
+    "expiry": "2028-10-29",
+    "status": "accredited"
+  },
+  "whangarei district council": {
+    "checked": "2026-12-04T09:51:08.220888+00:00",
+    "employer_name": "Whangarei District Council",
+    "expiry": "2028-08-31",
+    "status": "accredited"
+  },
+  "windsor engineering group": {
+    "checked": "2026-12-04T09:52:13.882881+00:00",
+    "employer_name": "WINDSOR ENGINEERING GROUP LIMITED",
+    "expiry": "2028-09-14",
+    "status": "accredited"
+  },
+  "younity": {
+    "checked": "2026-12-04T10:12:41.714975+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "zuru": {
+    "checked": "2026-12-04T09:52:46.210318+00:00",
+    "employer_name": "ZURU NEW ZEALAND LIMITED",
+    "expiry": "2028-06-08",
+    "status": "accredited"
+  }
+}
