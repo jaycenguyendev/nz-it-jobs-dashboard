@@ -33,6 +33,7 @@
   }
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html, body { margin: 0; overflow-x: hidden; }
 body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -47,6 +48,11 @@ h1 { font-size: 1.5rem; margin: 0 0 4px; }
   background: var(--warn-bg); color: var(--warn-fg);
   border-radius: 8px; padding: 10px 14px; margin: 0 0 16px; font-size: .92rem;
 }
+.banner {
+  background: var(--bad-bg); color: var(--bad-fg);
+  border-radius: 8px; padding: 10px 14px; margin: 0 0 12px; font-size: .92rem;
+}
+.banner ul { margin: 0; padding-left: 18px; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
 .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
 .stat b { display: block; font-size: 1.6rem; line-height: 1.2; }
@@ -89,7 +95,9 @@ td.title a:hover { text-decoration: underline; }
 <main>
   <h1>Việc làm IT tại New Zealand</h1>
   <p class="updated" id="updated"></p>
-  <p class="note">Tin do công ty tuyển dụng trung gian (recruiter) đăng sẽ được tra theo tên recruiter, nên có thể hiện ❌ dù công ty tuyển thật có accredited — hãy tự kiểm tra lại.</p>
+  <div id="staleBanner" class="banner" role="alert" hidden></div>
+  <div id="warnings" class="banner" role="alert" hidden><ul id="warningList"></ul></div>
+  <p class="note">Tin do công ty tuyển dụng trung gian (recruiter) đăng được tra theo tên của agency, nên ✅/⚠️/❌ phản ánh agency chứ không phải công ty tuyển thật. Tin của recruiter có nhãn "Recruiter" — hãy tự kiểm tra lại công ty tuyển thật.</p>
 
   <div id="app" hidden>
     <section class="stats">
@@ -108,8 +116,8 @@ td.title a:hover { text-decoration: underline; }
       <select id="fSource" aria-label="Nguồn">
         <option value="">Mọi nguồn</option>
       </select>
-      <select id="fCity" aria-label="Thành phố">
-        <option value="">Mọi thành phố</option>
+      <select id="fCity" aria-label="Khu vực">
+        <option value="">Mọi khu vực</option>
       </select>
       <input id="fText" type="search" placeholder="Tìm theo chức danh hoặc công ty" aria-label="Tìm kiếm">
     </section>
@@ -131,17 +139,27 @@ td.title a:hover { text-decoration: underline; }
   var STATUS = {
     accredited: { icon: "✅", label: "Accredited" },
     check: { icon: "⚠️", label: "Cần kiểm tra" },
-    not_found: { icon: "❌", label: "Không có trong danh sách" }
+    not_found: { icon: "❌", label: "Không có trong danh sách" },
+    expired: { icon: "⚠️", label: "Hết hạn công nhận", cls: "check" }
   };
+  var STALE_MS = 36 * 60 * 60 * 1000;
   var SOURCE_LABEL = { seek: "Seek", adzuna: "Adzuna" };
   var jobs = [];
   var todayStr = "";
+  var vnToday = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Ho_Chi_Minh", year: "numeric", month: "2-digit", day: "2-digit"
+  }).format(new Date());
   var $ = function (id) { return document.getElementById(id); };
 
   function cityOf(location) {
     if (!location) return "";
     var parts = String(location).split(",");
     return parts[parts.length - 1].trim() || String(location).trim();
+  }
+
+  function viewStatus(j) {
+    if (j.status === "accredited" && j.expiry && String(j.expiry) < vnToday) return "expired";
+    return STATUS[j.status] ? j.status : "not_found";
   }
 
   function el(tag, cls, text) {
@@ -182,7 +200,8 @@ td.title a:hover { text-decoration: underline; }
   function matches(j) {
     var st = $("fStatus").value, src = $("fSource").value, city = $("fCity").value;
     var q = $("fText").value.trim().toLowerCase();
-    if (st !== "all" && j.status !== st) return false;
+    var vs = viewStatus(j);
+    if (st !== "all" && vs !== st && !(st === "check" && vs === "expired")) return false;
     if (src && j.source !== src) return false;
     if (city && cityOf(j.location) !== city) return false;
     if (q && (String(j.title || "") + " " + String(j.company || "")).toLowerCase().indexOf(q) === -1) return false;
@@ -207,6 +226,7 @@ td.title a:hover { text-decoration: underline; }
 
     var tdCompany = el("td", null, j.company || "");
     tdCompany.dataset.label = "Công ty";
+    if (j.recruiter) tdCompany.appendChild(el("span", "sub", "Recruiter"));
     tr.appendChild(tdCompany);
 
     var tdLoc = el("td", null, j.location || "");
@@ -223,10 +243,11 @@ td.title a:hover { text-decoration: underline; }
 
     var tdStatus = el("td");
     tdStatus.dataset.label = "Visa";
-    var st = STATUS[j.status] || STATUS.not_found;
-    var badge = el("span", "badge " + (STATUS[j.status] ? j.status : "not_found"), st.icon + " " + st.label);
+    var vs = viewStatus(j);
+    var st = STATUS[vs];
+    var badge = el("span", "badge " + (st.cls || vs), st.icon + " " + st.label);
     tdStatus.appendChild(badge);
-    if ((j.status === "accredited" || j.status === "check") && j.employer_name) {
+    if (vs !== "not_found" && j.employer_name) {
       var tip = j.employer_name + (j.expiry ? " — Công nhận đến " + j.expiry : "");
       badge.title = tip;
       var sub = el("span", "sub", j.employer_name);
@@ -255,7 +276,20 @@ td.title a:hover { text-decoration: underline; }
     $("table").hidden = list.length === 0;
   }
 
+  function showBanners(data) {
+    var updatedAt = new Date(data.updated);
+    if (!isNaN(updatedAt) && Date.now() - updatedAt.getTime() > STALE_MS) {
+      $("staleBanner").textContent = "Dữ liệu đã cũ (cập nhật lần cuối hơn 36 giờ trước) — lần crawl gần đây có thể đã lỗi.";
+      $("staleBanner").hidden = false;
+    }
+    var warnings = Array.isArray(data.warnings) ? data.warnings : [];
+    var list = $("warningList");
+    warnings.forEach(function (w) { list.appendChild(el("li", null, String(w))); });
+    $("warnings").hidden = warnings.length === 0;
+  }
+
   function init(data) {
+    if (data && typeof data === "object") showBanners(data);
     if (!data || !Array.isArray(data.jobs) || data.jobs.length === 0) return showNoData();
     jobs = data.jobs;
     todayStr = typeof data.updated === "string" ? data.updated.slice(0, 10) : "";
@@ -263,7 +297,7 @@ td.title a:hover { text-decoration: underline; }
     $("updated").textContent = formatted ? "Cập nhật lúc " + formatted : "";
 
     $("statTotal").textContent = jobs.length;
-    $("statAccredited").textContent = jobs.filter(function (j) { return j.status === "accredited"; }).length;
+    $("statAccredited").textContent = jobs.filter(function (j) { return viewStatus(j) === "accredited"; }).length;
     $("statNew").textContent = jobs.filter(function (j) { return j.first_seen && j.first_seen === todayStr; }).length;
 
     var sources = [], cities = [];
