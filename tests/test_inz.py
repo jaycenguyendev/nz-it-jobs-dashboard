@@ -1,0 +1,150 @@
+import json
+from datetime import datetime, timedelta, timezone
+
+from crawler.inz import EmployerCache, lookup_employer, match_status, parse_inz_response
+
+
+def _raw(column, value):
+    return {"ID": 1, "Title": column, "APIColumn": column, "Value": value}
+
+
+def _payload(*employers):
+    items = []
+    for name, trading, expiry in employers:
+        items.append(
+            {
+                "field_schema": {
+                    "raw": [
+                        _raw("employerName", name),
+                        _raw("tradingName", trading),
+                        _raw("nzbn", "9429000000000"),
+                        _raw("expiryDateOfAccreditation", expiry),
+                    ]
+                }
+            }
+        )
+    return {"results": json.dumps(items)}
+
+
+XERO = _payload(("XERO LIMITED", "Xero", "2028-06-17T00:00:00"))
+
+
+def test_parse_returns_record():
+    recs = parse_inz_response(XERO)
+    assert recs == [
+        {"employerName": "XERO LIMITED", "tradingName": "Xero", "expiry": "2028-06-17"}
+    ]
+
+
+def test_parse_empty_payload():
+    assert parse_inz_response({}) == []
+
+
+def test_match_accredited_exact():
+    recs = parse_inz_response(XERO)
+    status, rec = match_status("Xero", recs)
+    assert status == "accredited"
+    assert rec["employerName"] == "XERO LIMITED"
+
+
+def test_match_check_partial():
+    recs = parse_inz_response(XERO)
+    assert match_status("Xero Payroll Team", recs)[0] == "check"
+
+
+def test_match_not_found():
+    recs = parse_inz_response(XERO)
+    assert match_status("Acme", recs) == ("not_found", None)
+
+
+def test_match_empty_normalized_company():
+    recs = parse_inz_response(XERO)
+    assert match_status("NZ Limited", recs) == ("not_found", None)
+
+
+def test_match_short_containment_ignored():
+    recs = [{"employerName": "ABC LIMITED", "tradingName": "", "expiry": "2028-01-01"}]
+    assert match_status("ab", recs)[0] == "not_found"
+
+
+def _cache_at(tmp_path, age_days):
+    path = tmp_path / "cache.json"
+    checked = datetime.now(timezone.utc) - timedelta(days=age_days)
+    path.write_text(
+        json.dumps(
+            {
+                "xero": {
+                    "status": "accredited",
+                    "employer_name": "XERO LIMITED",
+                    "expiry": "2028-06-17",
+                    "checked": checked.isoformat(),
+                }
+            }
+        )
+    )
+    return EmployerCache(str(path))
+
+
+def test_cache_stale_entry_returns_none(tmp_path):
+    assert _cache_at(tmp_path, 8).get("xero") is None
+
+
+def test_cache_fresh_entry_returned(tmp_path):
+    assert _cache_at(tmp_path, 1).get("xero")["status"] == "accredited"
+
+
+def test_cache_missing_file_is_empty(tmp_path):
+    assert EmployerCache(str(tmp_path / "nope.json")).get("xero") is None
+
+
+def test_cache_set_and_save_roundtrip(tmp_path):
+    fixed = datetime(2026, 12, 4, 1, 2, 3, tzinfo=timezone.utc)
+    path = tmp_path / "sub" / "cache.json"
+    cache = EmployerCache(str(path), now=lambda: fixed)
+    cache.set("xero", "accredited", {"employerName": "XERO LIMITED", "expiry": "2028-06-17"})
+    cache.set("acme", "not_found", None)
+    cache.save()
+    data = json.loads(path.read_text())
+    assert data["xero"] == {
+        "status": "accredited",
+        "employer_name": "XERO LIMITED",
+        "expiry": "2028-06-17",
+        "checked": fixed.isoformat(),
+    }
+    assert data["acme"]["employer_name"] is None
+    assert data["acme"]["expiry"] is None
+    assert EmployerCache(str(path), now=lambda: fixed).get("acme")["status"] == "not_found"
+
+
+class FakeResponse:
+    def __init__(self, payload):
+        self._payload = payload
+
+    def raise_for_status(self):
+        pass
+
+    def json(self):
+        return self._payload
+
+
+class FakeSession:
+    def __init__(self, payload):
+        self.payload = payload
+        self.calls = []
+
+    def post(self, url, **kwargs):
+        self.calls.append((url, kwargs))
+        return FakeResponse(self.payload)
+
+
+def test_lookup_employer_posts_and_parses():
+    session = FakeSession(XERO)
+    recs = lookup_employer("Xero", session)
+    url, kwargs = session.calls[0]
+    assert url == "https://www.immigration.govt.nz/list-api/getAPIResults/"
+    assert kwargs["timeout"] == 20
+    assert kwargs["files"]["query"] == (None, "Xero")
+    assert kwargs["files"]["collection"] == (None, "2")
+    assert kwargs["files"]["page"] == (None, "1")
+    assert kwargs["headers"]["User-Agent"] == "nz-it-jobs-dashboard"
+    assert recs[0]["employerName"] == "XERO LIMITED"
