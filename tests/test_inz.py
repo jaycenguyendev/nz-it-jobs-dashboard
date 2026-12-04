@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 import pytest
 import requests
 
-from crawler.inz import EmployerCache, lookup_employer, match_status, parse_inz_response
+from crawler.inz import EmployerCache, InzResolver, lookup_employer, match_status, parse_inz_response
 
 
 def _raw(column, value):
@@ -169,3 +169,143 @@ def test_lookup_other_400_raises():
 def test_lookup_500_raises():
     with pytest.raises(requests.HTTPError):
         lookup_employer("Acme", FakeSession({"Title": "No Results"}, 500))
+
+
+def _rec(employer, trading="", expiry="2028-01-01"):
+    return {"employerName": employer, "tradingName": trading, "expiry": expiry}
+
+
+def test_match_containment_requires_whole_words():
+    recs = [_rec("SPARKLE DIGITAL LIMITED")]
+    assert match_status("Spark", recs) == ("not_found", None)
+    assert match_status("Sparkle Digital Services", recs)[0] == "check"
+
+
+def test_match_weak_trading_name_exact_is_check():
+    recs = [_rec("ABC HOLDINGS LIMITED", "Kiwi")]
+    assert match_status("Kiwi", recs)[0] == "check"
+    recs = [_rec("ABC HOLDINGS LIMITED", "IBM")]
+    assert match_status("IBM", recs)[0] == "check"
+
+
+def test_match_strong_trading_name_exact_is_accredited():
+    recs = [_rec("ABC HOLDINGS LIMITED", "Kiwi Cloud Services")]
+    assert match_status("Kiwi Cloud Services", recs)[0] == "accredited"
+
+
+def test_match_short_employer_name_exact_is_accredited():
+    assert match_status("IBM", [_rec("IBM NEW ZEALAND LIMITED")])[0] == "accredited"
+
+
+def test_match_employer_name_beats_earlier_weak_trading_match():
+    recs = [_rec("OTHER CO LIMITED", "Kiwi"), _rec("KIWI LIMITED")]
+    status, rec = match_status("Kiwi", recs)
+    assert status == "accredited"
+    assert rec["employerName"] == "KIWI LIMITED"
+
+
+def test_match_folds_macrons():
+    recs = [_rec("NGĀ MĀTĀPUNA ORANGA LIMITED")]
+    assert match_status("Nga Matapuna Oranga", recs)[0] == "accredited"
+
+
+def test_cache_get_allow_stale_returns_old_entry(tmp_path):
+    cache = _cache_at(tmp_path, 30)
+    assert cache.get("xero") is None
+    assert cache.get("xero", allow_stale=True)["status"] == "accredited"
+
+
+class Lookup:
+    def __init__(self, records=None, error=None):
+        self.calls = []
+        self.records = records or []
+        self.error = error
+
+    def __call__(self, company):
+        self.calls.append(company)
+        if self.error:
+            raise self.error
+        return self.records
+
+
+def test_resolver_uses_fresh_cache_without_lookup(tmp_path):
+    lookup = Lookup()
+    resolver = InzResolver(_cache_at(tmp_path, 1), lookup)
+    assert resolver.resolve("Xero", "xero")["status"] == "accredited"
+    assert lookup.calls == []
+
+
+def test_resolver_caches_lookup_result(tmp_path):
+    cache = EmployerCache(str(tmp_path / "c.json"))
+    resolver = InzResolver(cache, Lookup(records=[_rec("ACME LIMITED")]))
+    assert resolver.resolve("Acme", "acme")["status"] == "accredited"
+    assert cache.get("acme")["employer_name"] == "ACME LIMITED"
+    assert resolver.warning is None
+
+
+def test_resolver_failure_uses_stale_entry_without_refreshing(tmp_path):
+    cache = _cache_at(tmp_path, 8)
+    before = json.loads((tmp_path / "cache.json").read_text())["xero"]["checked"]
+    resolver = InzResolver(cache, Lookup(error=RuntimeError("boom")))
+    entry = resolver.resolve("Xero", "xero")
+    assert entry["status"] == "accredited"
+    assert entry["employer_name"] == "XERO LIMITED"
+    assert entry["expiry"] == "2028-06-17"
+    cache.save()
+    assert json.loads((tmp_path / "cache.json").read_text())["xero"]["checked"] == before
+
+
+def test_resolver_failure_without_cache_is_check_and_not_cached(tmp_path):
+    cache = EmployerCache(str(tmp_path / "c.json"))
+    resolver = InzResolver(cache, Lookup(error=RuntimeError("boom")))
+    assert resolver.resolve("Acme", "acme") == {"status": "check", "employer_name": None, "expiry": None}
+    assert cache.get("acme", allow_stale=True) is None
+
+
+def test_resolver_circuit_breaker_stops_after_five_failures(tmp_path):
+    lookup = Lookup(error=RuntimeError("boom"))
+    resolver = InzResolver(EmployerCache(str(tmp_path / "c.json")), lookup)
+    statuses = [resolver.resolve(f"Co {i}", f"co {i}")["status"] for i in range(7)]
+    assert len(lookup.calls) == 5
+    assert statuses == ["check"] * 7
+    assert resolver.attempted == 5
+    assert resolver.failed == 5
+    assert resolver.warning
+
+
+def test_resolver_breaker_resets_on_success(tmp_path):
+    class Alternating(Lookup):
+        def __call__(self, company):
+            self.calls.append(company)
+            if len(self.calls) % 2:
+                raise RuntimeError("boom")
+            return []
+
+    lookup = Alternating()
+    resolver = InzResolver(EmployerCache(str(tmp_path / "c.json")), lookup)
+    for i in range(10):
+        resolver.resolve(f"Co {i}", f"co {i}")
+    assert len(lookup.calls) == 10
+    assert resolver.warning is None
+
+
+def test_resolver_warns_when_most_lookups_fail(tmp_path):
+    class MostlyFailing(Lookup):
+        def __call__(self, company):
+            self.calls.append(company)
+            if len(self.calls) % 3 == 0:
+                return []
+            raise RuntimeError("boom")
+
+    resolver = InzResolver(EmployerCache(str(tmp_path / "c.json")), MostlyFailing())
+    for i in range(6):
+        resolver.resolve(f"Co {i}", f"co {i}")
+    assert (resolver.attempted, resolver.failed) == (6, 4)
+    assert resolver.warning
+
+
+def test_resolver_no_warning_below_minimum_attempts(tmp_path):
+    resolver = InzResolver(EmployerCache(str(tmp_path / "c.json")), Lookup(error=RuntimeError("x")))
+    for i in range(4):
+        resolver.resolve(f"Co {i}", f"co {i}")
+    assert resolver.warning is None
