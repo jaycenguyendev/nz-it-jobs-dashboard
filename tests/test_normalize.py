@@ -1,5 +1,5 @@
 from crawler.models import Job
-from crawler.normalize import dedupe_key, is_anonymous, normalize_company
+from crawler.normalize import dedupe_key, is_anonymous, is_recruiter, normalize_company
 
 
 def make_job(source="adzuna", company="Xero Limited", title="Software Engineer"):
@@ -52,3 +52,24 @@ def test_job_key_and_defaults():
     assert job.status == "not_found"
     assert job.employer_name is None
     assert job.to_dict()["title"] == "Software Engineer"
+
+
+def test_normalize_folds_macrons_and_diacritics():
+    assert normalize_company("Ngā Mātāpuna Oranga") == "nga matapuna oranga"
+    assert normalize_company("Café Société Ltd") == "cafe societe"
+
+
+def test_dedupe_key_for_anonymous_or_empty_company_is_job_key():
+    assert dedupe_key(make_job(company="Confidential")) == "adzuna:1"
+    assert dedupe_key(make_job(company="NZ Limited")) == "adzuna:1"
+    assert dedupe_key(make_job(company="")) == "adzuna:1"
+
+
+def test_is_recruiter_matches_whole_name_or_word_prefix():
+    assert is_recruiter("robert half")
+    assert is_recruiter("salt recruitment")
+    assert is_recruiter("talent international")
+    assert not is_recruiter("saltwater")
+    assert not is_recruiter("talented devs")
+    assert not is_recruiter("xero")
+    assert not is_recruiter("")
