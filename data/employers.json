@@ -1,4 +1,16 @@
 {
+  "absolute it": {
+    "checked": "2026-12-05T07:21:25.975557+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "ac3": {
+    "checked": "2026-12-05T07:21:29.403311+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "aderant": {
     "checked": "2026-12-04T09:51:01.732235+00:00",
     "employer_name": "ADERANT LEGAL HOLDINGS (NZ) ULC",
@@ -124,6 +136,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "biomatters": {
+    "checked": "2026-12-05T07:21:27.744996+00:00",
+    "employer_name": "BIOMATTERS",
+    "expiry": "2028-03-27",
+    "status": "accredited"
   },
   "blue horizon ai": {
     "checked": "2026-12-04T10:12:34.436198+00:00",
@@ -316,6 +334,12 @@
     "employer_name": "FIRST FOCUS IT (NZ) LIMITED",
     "expiry": "2028-08-06",
     "status": "accredited"
+  },
+  "fletcher building": {
+    "checked": "2026-12-05T07:21:24.342427+00:00",
+    "employer_name": "FLETCHER BUILDING HOLDINGS LIMITED",
+    "expiry": "2027-04-07",
+    "status": "check"
   },
   "flicket": {
     "checked": "2026-12-04T10:13:58.121910+00:00",
@@ -587,6 +611,12 @@
     "expiry": "2028-08-25",
     "status": "accredited"
   },
+  "narrative": {
+    "checked": "2026-12-05T07:21:31.072082+00:00",
+    "employer_name": "SOFTWARE LIMITED",
+    "expiry": "2028-10-27",
+    "status": "check"
+  },
   "new era technology": {
     "checked": "2026-12-04T10:13:03.748812+00:00",
     "employer_name": null,
@@ -669,6 +699,12 @@
     "checked": "2026-12-04T09:50:40.199010+00:00",
     "employer_name": "PLACEME IT RECRUITMENT LIMITED",
     "expiry": "2027-10-16",
+    "status": "accredited"
+  },
+  "plast ax": {
+    "checked": "2026-12-05T07:21:22.684902+00:00",
+    "employer_name": "PLAST-AX LIMITED",
+    "expiry": "2026-12-17",
     "status": "accredited"
   },
   "plumbers gasfitters drainlayers board": {
