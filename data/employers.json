@@ -143,6 +143,12 @@
     "expiry": "2028-03-27",
     "status": "accredited"
   },
+  "bishop associates recruitment": {
+    "checked": "2026-12-06T07:07:50.532421+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "blue horizon ai": {
     "checked": "2026-12-04T10:12:34.436198+00:00",
     "employer_name": null,
@@ -869,8 +875,20 @@
     "expiry": null,
     "status": "not_found"
   },
+  "st pierre s sushi": {
+    "checked": "2026-12-06T07:07:44.351978+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "starfish consulting": {
     "checked": "2026-12-04T10:13:55.342110+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "stats": {
+    "checked": "2026-12-06T07:07:47.259665+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -923,6 +941,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "techspace consulting": {
+    "checked": "2026-12-06T07:07:52.986281+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "tenzing": {
     "checked": "2026-12-04T09:52:23.056013+00:00",
     "employer_name": "TENZING LIMITED",
@@ -958,6 +982,12 @@
     "employer_name": "THE PURE FOOD CO LIMITED",
     "expiry": "2028-10-21",
     "status": "accredited"
+  },
+  "theta": {
+    "checked": "2026-12-06T07:07:48.905142+00:00",
+    "employer_name": "THETA SYSTEMS LIMITED",
+    "expiry": "2028-05-12",
+    "status": "check"
   },
   "three60 consult": {
     "checked": "2026-12-04T10:13:50.998265+00:00",
