@@ -17,6 +17,12 @@
     "expiry": "2027-11-13",
     "status": "check"
   },
+  "adt security": {
+    "checked": "2026-12-07T07:44:40.721397+00:00",
+    "employer_name": "ADT SECURITY LIMITED",
+    "expiry": "2028-11-09",
+    "status": "accredited"
+  },
   "advanced networks group": {
     "checked": "2026-12-04T10:12:52.954038+00:00",
     "employer_name": null,
@@ -347,6 +353,12 @@
     "expiry": "2027-04-07",
     "status": "check"
   },
+  "fletcher construction": {
+    "checked": "2026-12-07T07:44:34.326961+00:00",
+    "employer_name": "FC INFRASTRUCTURE MANAGEMENT SERVICES LIMITED",
+    "expiry": "2028-10-19",
+    "status": "accredited"
+  },
   "flicket": {
     "checked": "2026-12-04T10:13:58.121910+00:00",
     "employer_name": null,
@@ -443,8 +455,20 @@
     "expiry": null,
     "status": "not_found"
   },
+  "hi technology innovation": {
+    "checked": "2026-12-07T07:44:47.205026+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "hosper": {
     "checked": "2026-12-04T10:13:39.884324+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "hsbc": {
+    "checked": "2026-12-07T07:44:45.484367+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -502,6 +526,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "kea aerospace": {
+    "checked": "2026-12-07T07:44:27.948750+00:00",
+    "employer_name": "KEA AEROSPACE LIMITED",
+    "expiry": "2027-07-23",
+    "status": "accredited"
   },
   "king co": {
     "checked": "2026-12-04T10:13:35.718174+00:00",
@@ -609,6 +639,18 @@
     "checked": "2026-12-04T09:48:50.889738+00:00",
     "employer_name": "MOBILE MENTOR LIMITED",
     "expiry": "2027-04-10",
+    "status": "accredited"
+  },
+  "momentum consulting": {
+    "checked": "2026-12-07T07:44:42.988111+00:00",
+    "employer_name": "MOMENTUM CONSULTING GROUP LIMITED",
+    "expiry": "2027-04-15",
+    "status": "check"
+  },
+  "mtf finance": {
+    "checked": "2026-12-07T07:44:39.055007+00:00",
+    "employer_name": "MOTOR TRADE FINANCE LIMITED",
+    "expiry": "2027-12-01",
     "status": "accredited"
   },
   "napier city council": {
@@ -899,6 +941,12 @@
     "expiry": "2027-11-26",
     "status": "check"
   },
+  "tabula": {
+    "checked": "2026-12-07T07:44:37.340062+00:00",
+    "employer_name": "TABULA LIMITED",
+    "expiry": "2028-05-04",
+    "status": "accredited"
+  },
   "tait communications": {
     "checked": "2026-12-04T09:52:50.868638+00:00",
     "employer_name": "TAIT INTERNATIONAL LIMITED",
@@ -937,6 +985,12 @@
   },
   "te wananga o aotearoa": {
     "checked": "2026-12-04T10:12:20.490237+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "tech angel": {
+    "checked": "2026-12-07T07:44:30.205984+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -1011,6 +1065,12 @@
     "checked": "2026-12-04T09:51:30.733459+00:00",
     "employer_name": "TRANSPOWER NEW ZEALAND LIMITED",
     "expiry": "2028-07-22",
+    "status": "accredited"
+  },
+  "tribe group": {
+    "checked": "2026-12-07T07:44:31.887161+00:00",
+    "employer_name": "TRIBE (NEW ZEALAND) LIMITED",
+    "expiry": "2028-06-18",
     "status": "accredited"
   },
   "tsb": {
