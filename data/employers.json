@@ -455,11 +455,23 @@
     "expiry": null,
     "status": "not_found"
   },
+  "heartland bank": {
+    "checked": "2026-12-08T10:43:48.893555+00:00",
+    "employer_name": "HEARTLAND BANK LIMITED",
+    "expiry": "2028-11-30",
+    "status": "accredited"
+  },
   "hi technology innovation": {
     "checked": "2026-12-07T07:44:47.205026+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "hnry": {
+    "checked": "2026-12-08T10:43:52.586547+00:00",
+    "employer_name": "HNRY LIMITED",
+    "expiry": "2028-11-21",
+    "status": "accredited"
   },
   "hosper": {
     "checked": "2026-12-04T10:13:39.884324+00:00",
@@ -689,11 +701,23 @@
     "expiry": null,
     "status": "not_found"
   },
+  "nomos one": {
+    "checked": "2026-12-08T10:43:54.566186+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "northpower": {
     "checked": "2026-12-04T09:52:24.645917+00:00",
     "employer_name": "NORTHPOWER LIMITED",
     "expiry": "2028-05-28",
     "status": "accredited"
+  },
+  "nurses organisation": {
+    "checked": "2026-12-08T10:43:45.515891+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
   },
   "nv play": {
     "checked": "2026-12-04T10:14:05.265348+00:00",
@@ -851,6 +875,12 @@
     "expiry": "2028-11-04",
     "status": "accredited"
   },
+  "rockit recruitment": {
+    "checked": "2026-12-08T10:43:42.905976+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "rwa people": {
     "checked": "2026-12-04T10:12:38.759570+00:00",
     "employer_name": null,
@@ -904,6 +934,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "space operations": {
+    "checked": "2026-12-08T10:43:50.853656+00:00",
+    "employer_name": "SPACE OPERATIONS NEW ZEALAND LIMITED",
+    "expiry": "2027-06-04",
+    "status": "accredited"
   },
   "spark": {
     "checked": "2026-12-04T09:51:53.120265+00:00",
