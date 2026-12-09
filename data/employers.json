@@ -125,6 +125,12 @@
     "expiry": "2028-09-22",
     "status": "accredited"
   },
+  "basketball": {
+    "checked": "2026-12-09T10:58:04.567764+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "bastion security group": {
     "checked": "2026-12-04T09:50:58.602486+00:00",
     "employer_name": "BASTION SECURITY GROUP LIMITED",
@@ -166,6 +172,12 @@
     "employer_name": "BLUECHIP INFOTECH NEW ZEALAND LIMITED",
     "expiry": "2027-02-18",
     "status": "accredited"
+  },
+  "bnz": {
+    "checked": "2026-12-09T10:58:07.427552+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
   },
   "cello group": {
     "checked": "2026-12-04T09:50:50.205859+00:00",
@@ -215,6 +227,12 @@
     "expiry": "2028-11-19",
     "status": "accredited"
   },
+  "crescent consulting": {
+    "checked": "2026-12-09T10:58:05.988957+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "crown equipment": {
     "checked": "2026-12-04T09:50:18.925565+00:00",
     "employer_name": "CROWN EQUIPMENT LIMITED",
@@ -255,6 +273,12 @@
     "checked": "2026-12-04T09:50:09.074766+00:00",
     "employer_name": "DIOCESAN SCHOOL FOR GIRLS",
     "expiry": "2028-07-15",
+    "status": "accredited"
+  },
+  "dxc technology": {
+    "checked": "2026-12-09T10:58:03.066536+00:00",
+    "employer_name": "DXC TECHNOLOGY NZ LIMITED",
+    "expiry": "2028-08-18",
     "status": "accredited"
   },
   "eagle technology": {
@@ -334,6 +358,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "farmlands co operative": {
+    "checked": "2026-12-09T10:58:10.266762+00:00",
+    "employer_name": "FARMLANDS CO-OPERATIVE SOCIETY LIMITED",
+    "expiry": "2028-11-19",
+    "status": "check"
   },
   "figtree solutions": {
     "checked": "2026-12-04T10:12:28.820836+00:00",
@@ -557,6 +587,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "kiwirail": {
+    "checked": "2026-12-09T10:58:08.862555+00:00",
+    "employer_name": "KIWIRAIL LIMITED",
+    "expiry": "2028-07-27",
+    "status": "accredited"
+  },
   "kuehne nagel": {
     "checked": "2026-12-04T10:12:47.410916+00:00",
     "employer_name": null,
@@ -611,6 +647,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "marlborough lines": {
+    "checked": "2026-12-09T10:58:01.565697+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "massey university": {
     "checked": "2026-12-04T09:50:43.359459+00:00",
     "employer_name": "Massey University",
@@ -619,6 +661,18 @@
   },
   "medical assurance society": {
     "checked": "2026-12-04T10:13:25.835426+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "medicines formulary": {
+    "checked": "2026-12-09T10:58:14.646976+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "megabus software": {
+    "checked": "2026-12-09T10:57:57.243391+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -923,6 +977,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "smart glazier software": {
+    "checked": "2026-12-09T10:57:58.700414+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "smartrak": {
     "checked": "2026-12-04T10:13:27.236144+00:00",
     "employer_name": null,
@@ -934,6 +994,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "southland district council": {
+    "checked": "2026-12-09T10:58:13.170394+00:00",
+    "employer_name": "Southland District Council",
+    "expiry": "2027-02-05",
+    "status": "accredited"
   },
   "space operations": {
     "checked": "2026-12-08T10:43:50.853656+00:00",
@@ -1137,6 +1203,12 @@
     "checked": "2026-12-04T09:51:46.882250+00:00",
     "employer_name": "University of Auckland",
     "expiry": "2028-03-31",
+    "status": "accredited"
+  },
+  "university of canterbury": {
+    "checked": "2026-12-09T10:58:00.097784+00:00",
+    "employer_name": "University of Canterbury",
+    "expiry": "2028-04-15",
     "status": "accredited"
   },
   "utility fleet vehicles": {
