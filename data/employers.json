@@ -59,10 +59,22 @@
     "expiry": null,
     "status": "not_found"
   },
+  "amaru": {
+    "checked": "2026-12-10T14:12:50.771190+00:00",
+    "employer_name": "AMARU LIMITED",
+    "expiry": "2027-05-02",
+    "status": "accredited"
+  },
   "amplifon": {
     "checked": "2026-12-04T09:52:31.071811+00:00",
     "employer_name": "AMPLIFON NZ LIMITED",
     "expiry": "2028-05-04",
+    "status": "accredited"
+  },
+  "anzco foods": {
+    "checked": "2026-12-10T14:12:49.119658+00:00",
+    "employer_name": "ANZCO FOODS LIMITED",
+    "expiry": "2028-07-08",
     "status": "accredited"
   },
   "aply": {
@@ -197,6 +209,12 @@
     "expiry": "2028-06-24",
     "status": "accredited"
   },
+  "clarkson electrical": {
+    "checked": "2026-12-10T14:12:39.123288+00:00",
+    "employer_name": "CLARKSON ELECTRICAL LIMITED",
+    "expiry": "2028-09-15",
+    "status": "accredited"
+  },
   "cloudland": {
     "checked": "2026-12-04T10:12:40.244621+00:00",
     "employer_name": null,
@@ -226,6 +244,12 @@
     "employer_name": "COTTONSOFT LIMITED",
     "expiry": "2028-11-19",
     "status": "accredited"
+  },
+  "credisense": {
+    "checked": "2026-12-10T14:12:32.489210+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
   },
   "crescent consulting": {
     "checked": "2026-12-09T10:58:05.988957+00:00",
@@ -419,6 +443,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "fresh direct": {
+    "checked": "2026-12-10T14:12:28.694834+00:00",
+    "employer_name": "FRESH DIRECT LIMITED",
+    "expiry": "2028-06-10",
+    "status": "accredited"
+  },
   "gallagher group": {
     "checked": "2026-12-04T09:52:15.245795+00:00",
     "employer_name": "GALLAGHER GROUP LIMITED",
@@ -555,6 +585,12 @@
     "checked": "2026-12-04T09:52:09.298221+00:00",
     "employer_name": "JADE SOFTWARE CORPORATION LIMITED",
     "expiry": "2028-05-13",
+    "status": "accredited"
+  },
+  "kaingaroa tipu": {
+    "checked": "2026-12-10T14:12:42.533791+00:00",
+    "employer_name": "KAINGAROA TIPU LIMITED",
+    "expiry": "2028-08-05",
     "status": "accredited"
   },
   "kami": {
@@ -785,6 +821,18 @@
     "expiry": "2027-09-11",
     "status": "accredited"
   },
+  "open country dairy": {
+    "checked": "2026-12-10T14:12:47.486513+00:00",
+    "employer_name": "OPEN COUNTRY DAIRY LIMITED",
+    "expiry": "2028-10-27",
+    "status": "accredited"
+  },
+  "open polytechnic": {
+    "checked": "2026-12-10T14:12:45.700514+00:00",
+    "employer_name": "The Open Polytechnic of New Zealand",
+    "expiry": "2026-12-23",
+    "status": "accredited"
+  },
   "optimyze business solutions": {
     "checked": "2026-12-04T10:12:23.260507+00:00",
     "employer_name": null,
@@ -893,6 +941,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "realnz": {
+    "checked": "2026-12-10T14:12:35.621871+00:00",
+    "employer_name": "REALNZ LIMITED",
+    "expiry": "2028-06-24",
+    "status": "accredited"
+  },
   "realty group": {
     "checked": "2026-12-04T09:49:54.158709+00:00",
     "employer_name": "CENTRAL REALTY GROUP LIMITED",
@@ -928,6 +982,12 @@
     "employer_name": "ROCKET LAB GLOBAL SERVICES, LLC",
     "expiry": "2028-11-04",
     "status": "accredited"
+  },
+  "rocketwerkz": {
+    "checked": "2026-12-10T14:12:53.195403+00:00",
+    "employer_name": "ROCKETWERKZ STUDIOS LIMITED",
+    "expiry": "2027-02-27",
+    "status": "check"
   },
   "rockit recruitment": {
     "checked": "2026-12-08T10:43:42.905976+00:00",
@@ -989,8 +1049,20 @@
     "expiry": null,
     "status": "not_found"
   },
+  "snapinspect": {
+    "checked": "2026-12-10T14:12:30.837365+00:00",
+    "employer_name": "SNAPINSPECT INTERNATIONAL LIMITED",
+    "expiry": "2028-01-14",
+    "status": "check"
+  },
   "solution squad": {
     "checked": "2026-12-04T10:12:12.023187+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "sourced it recruitment specialists": {
+    "checked": "2026-12-10T14:12:40.828109+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -1223,6 +1295,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "victoria university of wellington": {
+    "checked": "2026-12-10T14:12:37.445571+00:00",
+    "employer_name": "Victoria University of Wellington",
+    "expiry": "2028-05-15",
+    "status": "accredited"
+  },
   "watercare": {
     "checked": "2026-12-04T09:51:56.363437+00:00",
     "employer_name": "WATERCARE SERVICES LIMITED",
@@ -1252,6 +1330,12 @@
     "employer_name": "WINDSOR ENGINEERING GROUP LIMITED",
     "expiry": "2028-09-14",
     "status": "accredited"
+  },
+  "wm": {
+    "checked": "2026-12-10T14:12:33.900383+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
   },
   "younity": {
     "checked": "2026-12-04T10:12:41.714975+00:00",
