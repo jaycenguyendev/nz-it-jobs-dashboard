@@ -5,7 +5,7 @@
   },
   "absolute it|data analyst": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "absolute it|erp consultant": {
     "first_seen": "2026-12-09",
@@ -21,11 +21,15 @@
   },
   "ac3|senior technical business analyst - itom/itsm": {
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
+  },
+  "access apac|software engineer - unleashed software": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
   },
   "aderant|cloud operations support engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "adt security|commercial solutions engineer": {
     "first_seen": "2026-12-09",
@@ -33,7 +37,7 @@
   },
   "adt security|technical & engineering services lead": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "advanced networks group|level 2 it support role": {
     "first_seen": "2026-12-04",
@@ -41,7 +45,7 @@
   },
   "affco|business improvement specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "airways|national systems specialist": {
     "first_seen": "2026-12-04",
@@ -53,7 +57,7 @@
   },
   "alliance group|it service delivery manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "alpine spas|it systems & security administrator": {
     "first_seen": "2026-12-04",
@@ -61,7 +65,7 @@
   },
   "amaru|senior information security specialist": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "amplifon|data engineer": {
     "first_seen": "2026-12-04",
@@ -73,7 +77,7 @@
   },
   "aply|technical product manager - integrations": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "aply|technical product manager, core + integrations": {
     "first_seen": "2026-12-04",
@@ -81,15 +85,15 @@
   },
   "asb bank|platform lead - data and analytics": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "asb bank|principal architect - digital": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "assa abloy|systems administrator/infrastructure projects": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "assesshr|frontline (helpdesk) engineer": {
     "first_seen": "2026-12-04",
@@ -109,7 +113,7 @@
   },
   "auckland council|delivery manager - technology services": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "auckland council|operations systems support": {
     "first_seen": "2026-12-04",
@@ -117,7 +121,7 @@
   },
   "auckland grammar school|it support specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "australian office of parliamentary counsel|business systems analyst": {
     "first_seen": "2026-12-04",
@@ -125,23 +129,23 @@
   },
   "avanti finance|automation test engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "avanti finance|it infrastructure lead": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "banzpay technology|service management specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "basketball|data & insights analyst": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "bastion security group|experienced engineer /architect transition into security - wgtn or akld office": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "bastion security group|it and system support analyst": {
     "first_seen": "2026-12-04",
@@ -161,19 +165,23 @@
   },
   "beyond recruitment|cloud support & service desk engineer wellington & hamilton": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "beyond recruitment|data warehouse & bi specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "beyond recruitment|senior software developer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "beyond recruitment|technical delivery manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
+  },
+  "beyond recruitment|test lead": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
   },
   "biomatters|senior front-end engineer": {
     "first_seen": "2026-12-05",
@@ -185,67 +193,67 @@
   },
   "blue horizon ai|graduate ai developer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "bluechip infotech|senior procurement administrator": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "bnz|workplace support engineer team leader": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cello group|service delivery manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cervin holdings|senior product engineer (ai-driven development)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cervin holdings|technical lead (architecture, security & ai-driven development)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "chapman tripp|full stack software engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "clarkson electrical|development engineer \u2013 iot & software": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cloudland|cloud support engineer (christchurch)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cloudland|cloud support engineer (hamilton)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cloudland|cloud support engineer (hawkes bay)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cloudland|cloud support engineer (lower north region)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cloudland|service desk engineer l1/l2 (hamilton)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cognex|senior software engineer (rust/c++)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "comrad|application support specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "contrast technologies|technical support specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cottonsoft|it manager": {
     "first_seen": "2026-12-04",
@@ -253,31 +261,31 @@
   },
   "credisense|graduate functional consultant": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "crescent consulting|systems engineer (msp)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "crown equipment|systems engineer i": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cyclone|project coordinator": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cyclone|support engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "cyclone|technical lead \u2013 development, integrations & ai": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "dairy goat co op|business analyst - erp selection": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "deloitte|helpdesk analyst": {
     "first_seen": "2026-12-04",
@@ -285,15 +293,15 @@
   },
   "desertfire online|senior .net / azure technical lead - part-time contract": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "digital garage|cyber security lead": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "digital garage|gm of technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "diocesan school for girls|it support analyst": {
     "first_seen": "2026-12-04",
@@ -301,11 +309,11 @@
   },
   "dxc technology|technical support engineer": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "eagle technology|principal it consultant, infrastructure services": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "electoral commission|senior systems analyst": {
     "first_seen": "2026-12-05",
@@ -313,11 +321,11 @@
   },
   "electoral commission|systems analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "electronet|it support officer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "elephant bytes|full stack developer with experience in financial systems": {
     "first_seen": "2026-12-04",
@@ -325,31 +333,31 @@
   },
   "emrec|security operations lead (secops lead)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "entec services|summer internship \u2013 ai & business innovation": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "eos ecology|automation lead & ai adoption specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "epay|ict support technician": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "eq consultants|technology project leader": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "equinox it|senior cloud engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "eroad|chief information officer": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "eroad|data & ai consultant": {
     "first_seen": "2026-12-05",
@@ -361,7 +369,7 @@
   },
   "eroad|security analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "eroad|senior c# software engineer": {
     "first_seen": "2026-12-04",
@@ -381,19 +389,19 @@
   },
   "figtree solutions|service delivery consultant": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "first focus it|senior frontend software engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "first focus it|senior integration engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "first focus it|senior technical project manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "first focus it|support technician": {
     "first_seen": "2026-12-04",
@@ -405,7 +413,7 @@
   },
   "fletcher construction|core infrastructure engineer": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "fletcher construction|network engineer": {
     "first_seen": "2026-12-07",
@@ -417,7 +425,7 @@
   },
   "foodstuffs north island|associate platform engineer": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-12"
   },
   "foodstuffs north island|domain lead - data, analytics and productivity platforms": {
     "first_seen": "2026-12-06",
@@ -425,7 +433,7 @@
   },
   "foodstuffs north island|domian architect - integration & orchestration": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "foodstuffs north island|it service assurance owner": {
     "first_seen": "2026-12-04",
@@ -433,15 +441,15 @@
   },
   "foodstuffs north island|penetration tester": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "foodstuffs north island|servicenow administrator": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "foodstuffs north island|ui/ux designer": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "forsyth barr|business analyst - dunedin": {
     "first_seen": "2026-12-04",
@@ -453,11 +461,11 @@
   },
   "foundation partners|service desk engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "fresh direct|junior it technician": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "gallagher group|data engineer": {
     "first_seen": "2026-12-06",
@@ -469,19 +477,19 @@
   },
   "gallagher group|product specialist - animal performance & traceability": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "gallagher group|programme coordinator": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "gallagher group|senior project manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "gallagher group|service technician": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "gambit recruitment|system engineer": {
     "first_seen": "2026-12-04",
@@ -489,7 +497,7 @@
   },
   "gentrack|ict systems engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "green by nature|it operations & service delivery manager": {
     "first_seen": "2026-12-04",
@@ -497,27 +505,27 @@
   },
   "grinding gear games|customer support - night shift": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "h2r consulting|systems engineer": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halls logistics|data engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halls logistics|data engineering and ai lead": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halter|deployment operations coordinator": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halter|engineering manager - wireless connectivity & networks": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halter|engineering manager - wireless networks": {
     "first_seen": "2026-12-04",
@@ -525,23 +533,23 @@
   },
   "halter|product support manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halter|senior software developer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halter|software development manager": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "halter|tech lead - software development": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "harrison bloy|graduate it support technician": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "harvey norman|technical customer support specialist": {
     "first_seen": "2026-12-04",
@@ -549,7 +557,7 @@
   },
   "hawke s bay regional council|intermediate gis analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "hcltech|desktop\u00a0support\u00a0specialist (windows/mac\u00a0support)": {
     "first_seen": "2026-12-04",
@@ -561,11 +569,11 @@
   },
   "hi technology innovation|senior data scientist (payments & fraud)": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-12"
   },
   "hilton haulage|it support specialist \u2013 1st line": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "hnry|software engineer": {
     "first_seen": "2026-12-08",
@@ -581,47 +589,47 @@
   },
   "humankind|head of technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "humankind|qa tester & release coordinator": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "humanlogix|group technology manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "ignite spark|senior systems engineer | new plymouth": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "institute for earth science|cloud platform engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "institute for earth science|service desk analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "intelliworx|service desk lead - perm part time": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "intercoll services|associate bi analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "invercargill city council|information management advisor": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "isometric solutions|systems engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "it360|dream it service desk engineer (level 1)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "jade software corporation|service delivery manager": {
     "first_seen": "2026-12-04",
@@ -629,7 +637,7 @@
   },
   "kaingaroa tipu|data engineer (data engineer)": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "kami|customer support specialist": {
     "first_seen": "2026-12-08",
@@ -649,15 +657,15 @@
   },
   "kami|technical support specialist": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "kauri park nurseries|technical business analyst \u2013 business systems & automation": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "kea aerospace|it systems administrator": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "king co|graduate software engineer": {
     "first_seen": "2026-12-04",
@@ -665,23 +673,23 @@
   },
   "kings recruitment|dental equipment & software support technician": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "kiwirail|applications analyst | wellington": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "kordia|delivery lead": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "kuehne nagel|it specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "ld recruit|customer support and operational administration": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "les mills|director of customer service and digital operations": {
     "first_seen": "2026-12-04",
@@ -689,19 +697,23 @@
   },
   "linearstack|lead microsoft security consultant": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "livestock improvement corporation|principal technologist - information security (12m contract)": {
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-09"
   },
+  "livestock improvement corporation|technical lead - data loss prevention (12m contract)": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
+  },
   "lodestone energy|data engineer - energy": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "luma analytics|data engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "manage my health|ai solutions consultant": {
     "first_seen": "2026-12-04",
@@ -713,7 +725,7 @@
   },
   "marlborough lines|ict helpdesk technician": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "massey university|ai data & knowledge engineer": {
     "first_seen": "2026-12-04",
@@ -725,27 +737,27 @@
   },
   "medical assurance society|senior systems engineer, infrastructure": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "medicines formulary|lead terminologist - fixed term parental leave cover": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "megabus software|helpdesk support analyst (retail, point of sale specialist)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "mg fresh produce group|business systems lead": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "milestone information technology|deployment consultant - it equipment rollout": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "mitoq|integrations engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "moana|inventory lead": {
     "first_seen": "2026-12-04",
@@ -753,11 +765,11 @@
   },
   "mobile mentor|onsite help desk tier 1": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "momentum consulting|ai delivery coordinator": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "momentum consulting|business systems lead": {
     "first_seen": "2026-12-07",
@@ -765,11 +777,11 @@
   },
   "mtf finance|lead software engineer": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "mtf finance|quality assurance engineer": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "napier city council|insights analyst (fixed term)": {
     "first_seen": "2026-12-04",
@@ -781,15 +793,19 @@
   },
   "new era technology|entry level support engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "new era technology|support engineer l2 (escalations)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
+  },
+  "nextro|project co-odinator / junior project manager": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
   },
   "nga mataapuna oranga|it support": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "nobleprog|it project manager": {
     "first_seen": "2026-12-04",
@@ -797,27 +813,27 @@
   },
   "nodero|senior business analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "nomos one|senior software developer": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "northpower|network operations engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "northpower|senior project manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "northpower|service desk team lead": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "nurses organisation|ict officer - cybersecurity, data & reporting": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "nv play|software engineer (.net/azure) \u2013 live cricket platform": {
     "first_seen": "2026-12-04",
@@ -829,23 +845,23 @@
   },
   "onereg|quality assurance test engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "onereg|solutions architect (nz)": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "open country dairy|head of automation engineering": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "open polytechnic|platform specialist": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "optimyze business solutions|it support technician (l1-2) - hybrid, remote + onsite": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "ostitech|full stack developer": {
     "first_seen": "2026-12-04",
@@ -853,7 +869,7 @@
   },
   "outerdawn|data analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "pasefika family health group|kaitautoko hangarau m\u014dhiohio": {
     "first_seen": "2026-12-04",
@@ -865,7 +881,7 @@
   },
   "philip morris international|senior bi & analytics specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "placeme it recruitment|business analyst \u2013 legacy systems & digital transformation (2 positions)": {
     "first_seen": "2026-12-04",
@@ -877,11 +893,11 @@
   },
   "plumbers gasfitters drainlayers board|it operations manager (fixed term)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "plumbline|junior netsuite administrator": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "pmo people|data analyst contract": {
     "first_seen": "2026-12-04",
@@ -889,27 +905,27 @@
   },
   "pmo people|senior project manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "pmo people|support technician | pos": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "podcom|helpdesk support engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "potentia|agile delivery and release lead": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "potentia|data engineering lead": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-12"
   },
   "potentia|product engineering lead": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "potentia|senior cyber security engineer": {
     "first_seen": "2026-12-04",
@@ -925,27 +941,27 @@
   },
   "potentia|systems engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "powerco|change manager (12-month fixed term)": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09"
+    "last_seen": "2026-12-12"
   },
   "powerco|head of operational technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "powerco|sap application support specialist": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "precision farming|senior software engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "px solar|solar data analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "qualifications authority|assessment digital product owner": {
     "first_seen": "2026-12-04",
@@ -957,15 +973,15 @@
   },
   "randstad|systems administrator": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "realnz|ai enablement lead": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "realty group|technology support specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "reliance transport|business & data insights analyst": {
     "first_seen": "2026-12-04",
@@ -973,7 +989,7 @@
   },
   "riverlea group|head of technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "robert half|head of technology & transformation": {
     "first_seen": "2026-12-04",
@@ -981,7 +997,7 @@
   },
   "robert walters|head of technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rocket lab|principal network engineer": {
     "first_seen": "2026-12-04",
@@ -997,7 +1013,7 @@
   },
   "rocketwerkz|senior build engineer": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10"
+    "last_seen": "2026-12-12"
   },
   "rockit recruitment|level 1 it support engineer - managed services": {
     "first_seen": "2026-12-08",
@@ -1005,47 +1021,47 @@
   },
   "rwa people|account manager": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|application support analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|cyber security technical consultant": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|data engineer - ai": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|general manager technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|it operations director": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|network engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|senior systems engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|senior test analyst": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|system engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "rwa people|systems support engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "s stock exchange|systems manager": {
     "first_seen": "2026-12-04",
@@ -1053,23 +1069,23 @@
   },
   "s stock exchange|technical business analyst": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "search recruitment|erp project manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "seek:96085118": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "seek:96104640": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "seek:96187598": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "seek:96320544": {
     "first_seen": "2026-12-08",
@@ -1089,47 +1105,47 @@
   },
   "seqel|general manager technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "sitehost|junior developer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "smart glazier software|junior systems & cloud engineer": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "smart glazier software|systems & cloud infrastructure engineer": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "smartrak|head of technology": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "snapinspect|junior software tester / developer": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "solution squad|systems & networks administrator": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "sourced it recruitment specialists|service desk (6m contract)": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "southland district council|senior business analyst": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "space operations|radio systems engineer": {
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "spark|architect": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "spark|fraud partner": {
     "first_seen": "2026-12-04",
@@ -1141,11 +1157,11 @@
   },
   "sprout group|security operations manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "sprout group|senior software engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "st pierre s sushi|associate systems support analyst": {
     "first_seen": "2026-12-06",
@@ -1153,11 +1169,15 @@
   },
   "starfish consulting|infrastructure engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
+  },
+  "starfish consulting|programme risk manager": {
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12"
   },
   "starfish consulting|senior project manager": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "stats|systems engineer | kaip\u016bhanga p\u016bnaha": {
     "first_seen": "2026-12-06",
@@ -1165,11 +1185,11 @@
   },
   "sunstone talent|intermediate it support engineer (desktop / junior sysadmin)": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "super liquor|business systems & enablement lead": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "tabula|ai data and automation developer": {
     "first_seen": "2026-12-07",
@@ -1189,7 +1209,7 @@
   },
   "talent evolved|software developer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "talent link|ai product engineer": {
     "first_seen": "2026-12-04",
@@ -1197,11 +1217,11 @@
   },
   "talent vault|senior test lead - salesforce": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "taupo district council|ai specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "tauranga city council|digital security project manager (fixed term)": {
     "first_seen": "2026-12-06",
@@ -1213,7 +1233,7 @@
   },
   "tauranga city council|governance systems advisor (fixed-term)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "te wananga o aotearoa|engineer \u2013 it service operations": {
     "first_seen": "2026-12-04",
@@ -1221,11 +1241,11 @@
   },
   "tech angel|tech support": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "techspace consulting|senior data engineer- te puke": {
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06"
+    "last_seen": "2026-12-12"
   },
   "tenzing|data consultant": {
     "first_seen": "2026-12-04",
@@ -1233,7 +1253,7 @@
   },
   "tertiary education commission|applications analyst (service now portfolio)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "thankyou payroll|security & compliance manager (enterprise security)": {
     "first_seen": "2026-12-04",
@@ -1245,11 +1265,11 @@
   },
   "the people place|general manager data strategy & innovation": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "the pure food co|business analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "theta|senior project manager": {
     "first_seen": "2026-12-06",
@@ -1257,11 +1277,11 @@
   },
   "third age health services|clinical systems & data analyst": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "three60 consult|process automation & ai implementation lead": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "todd group|service delivery & portfolio manager": {
     "first_seen": "2026-12-04",
@@ -1273,11 +1293,11 @@
   },
   "transpower|maximo technical specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "tribe group|junior project manager": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "tribe group|senior cloud and infrastructure engineer": {
     "first_seen": "2026-12-07",
@@ -1289,15 +1309,15 @@
   },
   "tuhoe trust|it support & infrastructure specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "tvnz|ai engineer": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "tvnz|head of cyber security": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "tvnz|infrastructure & platforms lead": {
     "first_seen": "2026-12-04",
@@ -1309,11 +1329,11 @@
   },
   "tvnz|service centre analyst": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "umbrellar technology group|service delivery manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "university of auckland|senior systems security engineer - health information": {
     "first_seen": "2026-12-04",
@@ -1321,7 +1341,7 @@
   },
   "university of canterbury|service desk analyst": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "utility fleet vehicles|director of programme management": {
     "first_seen": "2026-12-04",
@@ -1333,11 +1353,11 @@
   },
   "victoria university of wellington|applications support specialist": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "victoria university of wellington|client services analyst": {
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "victoria university of wellington|senior client services analyst": {
     "first_seen": "2026-12-10",
@@ -1345,27 +1365,27 @@
   },
   "watercare|business analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "watercare|senior delivery lead - contract": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "watercare|senior technical business analyst": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "watercare|technical business analyst": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "wel networks|cyber security specialist": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "whakatane mill|it manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "whangarei district council|ict systems engineer": {
     "first_seen": "2026-12-04",
@@ -1377,7 +1397,7 @@
   },
   "wm|infrastructure engineer": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "younity|azure integration architect": {
     "first_seen": "2026-12-07",
@@ -1385,11 +1405,11 @@
   },
   "younity|data engineer": {
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "younity|delivery manager - large-scale desktop deployment | windows 11 | euc": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "younity|it support analyst": {
     "first_seen": "2026-12-04",
@@ -1397,7 +1417,7 @@
   },
   "younity|platform engineer (kubernetes)": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "younity|principal architect": {
     "first_seen": "2026-12-07",
@@ -1409,7 +1429,7 @@
   },
   "younity|solutions architect": {
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "younity|system test engineer": {
     "first_seen": "2026-12-06",
@@ -1417,7 +1437,7 @@
   },
   "younity|technical delivery manager": {
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   },
   "younity|workday technical consultant": {
     "first_seen": "2026-12-04",
@@ -1429,6 +1449,6 @@
   },
   "zuru|it infrastructure engineer": {
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-11"
+    "last_seen": "2026-12-12"
   }
 }

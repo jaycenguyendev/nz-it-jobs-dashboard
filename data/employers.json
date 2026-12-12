@@ -1,12 +1,18 @@
 {
   "absolute it": {
-    "checked": "2026-12-05T07:21:25.975557+00:00",
+    "checked": "2026-12-12T14:35:39.523117+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
   },
   "ac3": {
-    "checked": "2026-12-05T07:21:29.403311+00:00",
+    "checked": "2026-12-12T14:35:46.138143+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "access apac": {
+    "checked": "2026-12-12T14:35:42.859580+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -690,7 +696,7 @@
     "status": "accredited"
   },
   "livestock improvement corporation": {
-    "checked": "2026-12-04T10:14:20.656860+00:00",
+    "checked": "2026-12-12T14:35:47.789355+00:00",
     "employer_name": "LIVESTOCK IMPROVEMENT CORPORATION LIMITED",
     "expiry": "2028-06-22",
     "status": "accredited"
@@ -808,6 +814,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "nextro": {
+    "checked": "2026-12-12T14:35:41.197193+00:00",
+    "employer_name": "NEXTRO LIMITED",
+    "expiry": "2027-05-04",
+    "status": "accredited"
   },
   "nga mataapuna oranga": {
     "checked": "2026-12-11T14:48:18.045114+00:00",

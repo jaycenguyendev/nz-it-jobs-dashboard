@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-11T14:47:49.522697+00:00",
+  "updated": "2026-12-12T14:35:37.353788+00:00",
   "warnings": [
     "Thiếu Adzuna API key, không lấy tin từ Adzuna"
   ],
   "jobs": [
+    {
+      "id": "96434597",
+      "source": "seek",
+      "title": "Project Co-odinator / Junior Project Manager",
+      "company": "Nextro",
+      "location": "Auckland CBD, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96434597",
+      "posted": "2026-12-12",
+      "status": "accredited",
+      "employer_name": "NEXTRO LIMITED",
+      "expiry": "2027-05-04",
+      "first_seen": "2026-12-12",
+      "recruiter": false
+    },
     {
       "id": "96419809",
       "source": "seek",
@@ -50,21 +65,6 @@
       "recruiter": false
     },
     {
-      "id": "96398687",
-      "source": "seek",
-      "title": "Applications Support Specialist",
-      "company": "Victoria University of Wellington",
-      "location": "Kelburn, Wellington",
-      "salary": "$86,114 to $118,878 per annum",
-      "url": "https://nz.seek.com/job/96398687",
-      "posted": "2026-12-10",
-      "status": "accredited",
-      "employer_name": "Victoria University of Wellington",
-      "expiry": "2028-05-15",
-      "first_seen": "2026-12-10",
-      "recruiter": false
-    },
-    {
       "id": "96398266",
       "source": "seek",
       "title": "AI Enablement Lead",
@@ -76,6 +76,21 @@
       "status": "accredited",
       "employer_name": "REALNZ LIMITED",
       "expiry": "2028-06-24",
+      "first_seen": "2026-12-10",
+      "recruiter": false
+    },
+    {
+      "id": "96398687",
+      "source": "seek",
+      "title": "Applications Support Specialist",
+      "company": "Victoria University of Wellington",
+      "location": "Kelburn, Wellington",
+      "salary": "$86,114 to $118,878 per annum",
+      "url": "https://nz.seek.com/job/96398687",
+      "posted": "2026-12-10",
+      "status": "accredited",
+      "employer_name": "Victoria University of Wellington",
+      "expiry": "2028-05-15",
       "first_seen": "2026-12-10",
       "recruiter": false
     },
@@ -260,21 +275,6 @@
       "recruiter": false
     },
     {
-      "id": "96390713",
-      "source": "seek",
-      "title": "Senior Data Engineer",
-      "company": "ANZCO Foods",
-      "location": "Christchurch Central, Canterbury",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96390713",
-      "posted": "2026-12-09",
-      "status": "accredited",
-      "employer_name": "ANZCO FOODS LIMITED",
-      "expiry": "2028-07-08",
-      "first_seen": "2026-12-10",
-      "recruiter": false
-    },
-    {
       "id": "96372533",
       "source": "seek",
       "title": "Senior Information Security Specialist",
@@ -287,6 +287,21 @@
       "employer_name": "AMARU LIMITED",
       "expiry": "2027-05-02",
       "first_seen": "2026-12-10",
+      "recruiter": false
+    },
+    {
+      "id": "96368681",
+      "source": "seek",
+      "title": "Change Manager (12-Month Fixed Term)",
+      "company": "Powerco",
+      "location": "Tauranga Central, Bay of Plenty",
+      "salary": "Competitive salary and great career opportunities",
+      "url": "https://nz.seek.com/job/96368681",
+      "posted": "2026-12-09",
+      "status": "accredited",
+      "employer_name": "POWERCO LIMITED",
+      "expiry": "2028-07-09",
+      "first_seen": "2026-12-09",
       "recruiter": false
     },
     {
@@ -402,36 +417,6 @@
       "location": "Penrose, Auckland",
       "salary": null,
       "url": "https://nz.seek.com/job/96326466",
-      "posted": "2026-12-07",
-      "status": "accredited",
-      "employer_name": "FC INFRASTRUCTURE MANAGEMENT SERVICES LIMITED",
-      "expiry": "2028-10-19",
-      "first_seen": "2026-12-07",
-      "recruiter": false
-    },
-    {
-      "id": "96325159",
-      "source": "seek",
-      "title": "AI Data and Automation Developer",
-      "company": "Tabula",
-      "location": "Mosgiel, Otago",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96325159",
-      "posted": "2026-12-07",
-      "status": "accredited",
-      "employer_name": "TABULA LIMITED",
-      "expiry": "2028-05-04",
-      "first_seen": "2026-12-07",
-      "recruiter": false
-    },
-    {
-      "id": "96326325",
-      "source": "seek",
-      "title": "Network Engineer",
-      "company": "Fletcher Construction",
-      "location": "Penrose, Auckland",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96326325",
       "posted": "2026-12-07",
       "status": "accredited",
       "employer_name": "FC INFRASTRUCTURE MANAGEMENT SERVICES LIMITED",
@@ -586,21 +571,6 @@
       "status": "accredited",
       "employer_name": "MOBILE MENTOR LIMITED",
       "expiry": "2027-04-10",
-      "first_seen": "2026-12-04",
-      "recruiter": false
-    },
-    {
-      "id": "96246560",
-      "source": "seek",
-      "title": "IT Operations & Service Delivery Manager",
-      "company": "Green by Nature",
-      "location": "Hillcrest, Auckland",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96246560",
-      "posted": "2026-12-02",
-      "status": "accredited",
-      "employer_name": "GREEN BY NATURE NZ LIMITED",
-      "expiry": "2028-08-19",
       "first_seen": "2026-12-04",
       "recruiter": false
     },
@@ -962,6 +932,21 @@
       "employer_name": "The Auckland Grammar School Board",
       "expiry": "2028-06-30",
       "first_seen": "2026-12-04",
+      "recruiter": false
+    },
+    {
+      "id": "96104500",
+      "source": "seek",
+      "title": "Associate Platform Engineer",
+      "company": "Foodstuffs North Island",
+      "location": "Mangere, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96104500",
+      "posted": "2026-11-25",
+      "status": "accredited",
+      "employer_name": "FOODSTUFFS NORTH ISLAND LIMITED",
+      "expiry": "2028-07-01",
+      "first_seen": "2026-12-07",
       "recruiter": false
     },
     {
@@ -1340,6 +1325,21 @@
       "recruiter": false
     },
     {
+      "id": "95909977",
+      "source": "seek",
+      "title": "Technical Lead - Data Loss Prevention (12m Contract)",
+      "company": "Livestock Improvement Corporation",
+      "location": "Auckland CBD, Auckland",
+      "salary": "Work in the sector that powers the NZ economy !",
+      "url": "https://nz.seek.com/job/95909977",
+      "posted": "2026-11-16",
+      "status": "accredited",
+      "employer_name": "LIVESTOCK IMPROVEMENT CORPORATION LIMITED",
+      "expiry": "2028-06-22",
+      "first_seen": "2026-12-12",
+      "recruiter": false
+    },
+    {
       "id": "95904662",
       "source": "seek",
       "title": "Penetration Tester",
@@ -1370,36 +1370,6 @@
       "recruiter": false
     },
     {
-      "id": "95849296",
-      "source": "seek",
-      "title": "Test Lead / Business Analyst",
-      "company": "Perpetual Guardian",
-      "location": "Auckland CBD, Auckland",
-      "salary": "Medical & Life Insurance package included",
-      "url": "https://nz.seek.com/job/95849296",
-      "posted": "2026-11-12",
-      "status": "accredited",
-      "employer_name": "PERPETUAL TRUST LIMITED",
-      "expiry": "2027-07-03",
-      "first_seen": "2026-12-04",
-      "recruiter": false
-    },
-    {
-      "id": "95843599",
-      "source": "seek",
-      "title": "Senior Front-End Engineer",
-      "company": "Biomatters",
-      "location": "Auckland CBD, Auckland",
-      "salary": null,
-      "url": "https://nz.seek.com/job/95843599",
-      "posted": "2026-11-12",
-      "status": "accredited",
-      "employer_name": "BIOMATTERS",
-      "expiry": "2028-03-27",
-      "first_seen": "2026-12-05",
-      "recruiter": false
-    },
-    {
       "id": "96420174",
       "source": "seek",
       "title": "IT Support Specialist – 1st line",
@@ -1411,21 +1381,6 @@
       "status": "check",
       "employer_name": "HILTON HAULAGE LIMITED PARTNERSHIP",
       "expiry": "2028-05-22",
-      "first_seen": "2026-12-11",
-      "recruiter": false
-    },
-    {
-      "id": "96419254",
-      "source": "seek",
-      "title": "NOC Analyst",
-      "company": "Atturra",
-      "location": "Auckland",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96419254",
-      "posted": "2026-12-11",
-      "status": "check",
-      "employer_name": "ATTURRA PERSONNEL (NZ) LIMITED",
-      "expiry": "2028-05-29",
       "first_seen": "2026-12-11",
       "recruiter": false
     },
@@ -1442,21 +1397,6 @@
       "employer_name": "SNAPINSPECT INTERNATIONAL LIMITED",
       "expiry": "2028-01-14",
       "first_seen": "2026-12-10",
-      "recruiter": false
-    },
-    {
-      "id": "96412622",
-      "source": "seek",
-      "title": "Software Engineer",
-      "company": "Seequent",
-      "location": "Christchurch, Canterbury",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96412622",
-      "posted": "2026-12-10",
-      "status": "check",
-      "employer_name": "SEEQUENT ULC",
-      "expiry": "2028-08-10",
-      "first_seen": "2026-12-11",
       "recruiter": false
     },
     {
@@ -1640,6 +1580,21 @@
       "recruiter": false
     },
     {
+      "id": "96007300",
+      "source": "seek",
+      "title": "SENIOR BUILD ENGINEER",
+      "company": "Rocketwerkz",
+      "location": "Auckland CBD, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96007300",
+      "posted": "2026-11-19",
+      "status": "check",
+      "employer_name": "ROCKETWERKZ STUDIOS LIMITED",
+      "expiry": "2027-02-27",
+      "first_seen": "2026-12-10",
+      "recruiter": false
+    },
+    {
       "id": "95965977",
       "source": "seek",
       "title": "Technology Support Specialist",
@@ -1700,13 +1655,13 @@
       "recruiter": false
     },
     {
-      "id": "96418845",
+      "id": "96422083",
       "source": "seek",
-      "title": "Intermediate IT Support Engineer (Desktop / Junior SysAdmin)",
-      "company": "Sunstone Talent",
-      "location": "Christchurch, Canterbury",
-      "salary": "$75k-$85k+WellnessBen+ModOffices+Flexible/someWFH",
-      "url": "https://nz.seek.com/job/96418845",
+      "title": "Group Technology Manager",
+      "company": "humanlogix",
+      "location": "Glenfield, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96422083",
       "posted": "2026-12-11",
       "status": "not_found",
       "employer_name": null,
@@ -1715,13 +1670,13 @@
       "recruiter": false
     },
     {
-      "id": "96422083",
+      "id": "96418845",
       "source": "seek",
-      "title": "Group Technology Manager",
-      "company": "humanlogix",
-      "location": "Glenfield, Auckland",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96422083",
+      "title": "Intermediate IT Support Engineer (Desktop / Junior SysAdmin)",
+      "company": "Sunstone Talent",
+      "location": "Christchurch, Canterbury",
+      "salary": "$75k-$85k+WellnessBen+ModOffices+Flexible/someWFH",
+      "url": "https://nz.seek.com/job/96418845",
       "posted": "2026-12-11",
       "status": "not_found",
       "employer_name": null,
@@ -1805,13 +1760,13 @@
       "recruiter": false
     },
     {
-      "id": "96412918",
+      "id": "96413004",
       "source": "seek",
-      "title": "Clinical Systems & Data Analyst",
-      "company": "Third Age Health Services Ltd",
-      "location": "Avondale, Auckland",
-      "salary": "$75,000 – $80,000 per year",
-      "url": "https://nz.seek.com/job/96412918",
+      "title": "Systems & Cloud Infrastructure Engineer",
+      "company": "Smart Glazier Software NZ Limited",
+      "location": "Albany, Auckland",
+      "salary": "$100,000 – $125,000 per year",
+      "url": "https://nz.seek.com/job/96413004",
       "posted": "2026-12-10",
       "status": "not_found",
       "employer_name": null,
@@ -1820,13 +1775,13 @@
       "recruiter": false
     },
     {
-      "id": "96413004",
+      "id": "96412918",
       "source": "seek",
-      "title": "Systems & Cloud Infrastructure Engineer",
-      "company": "Smart Glazier Software NZ Limited",
-      "location": "Albany, Auckland",
-      "salary": "$100,000 – $125,000 per year",
-      "url": "https://nz.seek.com/job/96413004",
+      "title": "Clinical Systems & Data Analyst",
+      "company": "Third Age Health Services Ltd",
+      "location": "Avondale, Auckland",
+      "salary": "$75,000 – $80,000 per year",
+      "url": "https://nz.seek.com/job/96412918",
       "posted": "2026-12-10",
       "status": "not_found",
       "employer_name": null,
@@ -1863,6 +1818,21 @@
       "expiry": null,
       "first_seen": "2026-12-10",
       "recruiter": true
+    },
+    {
+      "id": "96399429",
+      "source": "seek",
+      "title": "Software Engineer - Unleashed Software",
+      "company": "Access APAC",
+      "location": "Auckland CBD, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96399429",
+      "posted": "2026-12-10",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-12",
+      "recruiter": false
     },
     {
       "id": "96408745",
@@ -2210,21 +2180,6 @@
       "recruiter": false
     },
     {
-      "id": "96320524",
-      "source": "seek",
-      "title": "Azure Integration Architect",
-      "company": "Younity",
-      "location": "Auckland CBD, Auckland",
-      "salary": null,
-      "url": "https://nz.seek.com/job/96320524",
-      "posted": "2026-12-06",
-      "status": "not_found",
-      "employer_name": null,
-      "expiry": null,
-      "first_seen": "2026-12-07",
-      "recruiter": false
-    },
-    {
       "id": "96316912",
       "source": "seek",
       "title": "Tech Support",
@@ -2240,13 +2195,13 @@
       "recruiter": false
     },
     {
-      "id": "96291337",
+      "id": "96295966",
       "source": "seek",
-      "title": "General Manager Data Strategy & Innovation",
-      "company": "The People Place",
+      "title": "Data Engineer - AI",
+      "company": "RWA People",
       "location": "Auckland",
-      "salary": "Executive package for a newly created ELT role",
-      "url": "https://nz.seek.com/job/96291337",
+      "salary": "Competitive",
+      "url": "https://nz.seek.com/job/96295966",
       "posted": "2026-12-04",
       "status": "not_found",
       "employer_name": null,
@@ -2255,13 +2210,13 @@
       "recruiter": false
     },
     {
-      "id": "96295966",
+      "id": "96291337",
       "source": "seek",
-      "title": "Data Engineer - AI",
-      "company": "RWA People",
+      "title": "General Manager Data Strategy & Innovation",
+      "company": "The People Place",
       "location": "Auckland",
-      "salary": "Competitive",
-      "url": "https://nz.seek.com/job/96295966",
+      "salary": "Executive package for a newly created ELT role",
+      "url": "https://nz.seek.com/job/96291337",
       "posted": "2026-12-04",
       "status": "not_found",
       "employer_name": null,
@@ -2510,6 +2465,21 @@
       "recruiter": false
     },
     {
+      "id": "96235754",
+      "source": "seek",
+      "title": "Senior Data Scientist (Payments & Fraud)",
+      "company": "HI Technology & Innovation",
+      "location": "Auckland CBD, Auckland",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96235754",
+      "posted": "2026-12-01",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-07",
+      "recruiter": false
+    },
+    {
       "id": "96210011",
       "source": "seek",
       "title": "IT Support Technician (L1-2) - Hybrid, Remote + Onsite",
@@ -2540,21 +2510,6 @@
       "recruiter": false
     },
     {
-      "id": "96194784",
-      "source": "seek",
-      "title": "QA Tester & Release Coordinator",
-      "company": "Humankind",
-      "location": "Christchurch Central, Canterbury",
-      "salary": "Salary + benefits + car park",
-      "url": "https://nz.seek.com/job/96194784",
-      "posted": "2026-11-30",
-      "status": "not_found",
-      "employer_name": null,
-      "expiry": null,
-      "first_seen": "2026-12-04",
-      "recruiter": false
-    },
-    {
       "id": "96198167",
       "source": "seek",
       "title": "Technical Lead (Architecture, Security & AI-Driven Development)",
@@ -2570,13 +2525,13 @@
       "recruiter": false
     },
     {
-      "id": "96210315",
+      "id": "96194784",
       "source": "seek",
-      "title": "ERP Project Manager",
-      "company": "Search Recruitment",
-      "location": "Nelson Central, Tasman",
-      "salary": "Competitive rate of pay",
-      "url": "https://nz.seek.com/job/96210315",
+      "title": "QA Tester & Release Coordinator",
+      "company": "Humankind",
+      "location": "Christchurch Central, Canterbury",
+      "salary": "Salary + benefits + car park",
+      "url": "https://nz.seek.com/job/96194784",
       "posted": "2026-11-30",
       "status": "not_found",
       "employer_name": null,
@@ -2592,6 +2547,21 @@
       "location": "Ponsonby, Auckland",
       "salary": null,
       "url": "https://nz.seek.com/job/96197590",
+      "posted": "2026-11-30",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-04",
+      "recruiter": false
+    },
+    {
+      "id": "96210315",
+      "source": "seek",
+      "title": "ERP Project Manager",
+      "company": "Search Recruitment",
+      "location": "Nelson Central, Tasman",
+      "salary": "Competitive rate of pay",
+      "url": "https://nz.seek.com/job/96210315",
       "posted": "2026-11-30",
       "status": "not_found",
       "employer_name": null,
@@ -2645,21 +2615,6 @@
       "recruiter": false
     },
     {
-      "id": "96188861",
-      "source": "seek",
-      "title": "Software Developer",
-      "company": "Talent Evolved",
-      "location": "Christchurch Central, Canterbury",
-      "salary": "Base + ESOP + flexible work",
-      "url": "https://nz.seek.com/job/96188861",
-      "posted": "2026-11-29",
-      "status": "not_found",
-      "employer_name": null,
-      "expiry": null,
-      "first_seen": "2026-12-04",
-      "recruiter": true
-    },
-    {
       "id": "96188299",
       "source": "seek",
       "title": "GM of Technology",
@@ -2673,6 +2628,21 @@
       "expiry": null,
       "first_seen": "2026-12-04",
       "recruiter": false
+    },
+    {
+      "id": "96188861",
+      "source": "seek",
+      "title": "Software Developer",
+      "company": "Talent Evolved",
+      "location": "Christchurch Central, Canterbury",
+      "salary": "Base + ESOP + flexible work",
+      "url": "https://nz.seek.com/job/96188861",
+      "posted": "2026-11-29",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-04",
+      "recruiter": true
     },
     {
       "id": "96187538",
@@ -2732,6 +2702,21 @@
       "employer_name": null,
       "expiry": null,
       "first_seen": "2026-12-04",
+      "recruiter": false
+    },
+    {
+      "id": "96159292",
+      "source": "seek",
+      "title": "Programme Risk Manager",
+      "company": "Starfish Consulting",
+      "location": "Wellington Central, Wellington",
+      "salary": null,
+      "url": "https://nz.seek.com/job/96159292",
+      "posted": "2026-11-27",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-12",
       "recruiter": false
     },
     {
@@ -2852,6 +2837,21 @@
       "employer_name": null,
       "expiry": null,
       "first_seen": "2026-12-04",
+      "recruiter": false
+    },
+    {
+      "id": "96107215",
+      "source": "seek",
+      "title": "Senior Data Engineer- Te Puke",
+      "company": "Techspace Consulting",
+      "location": "Auckland CBD, Auckland",
+      "salary": "$180,000-$200,000",
+      "url": "https://nz.seek.com/job/96107215",
+      "posted": "2026-11-25",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-06",
       "recruiter": false
     },
     {
@@ -3290,13 +3290,13 @@
       "recruiter": false
     },
     {
-      "id": "95979574",
+      "id": "95960757",
       "source": "seek",
-      "title": "Network Engineer",
-      "company": "RWA People",
+      "title": "Process Automation & AI Implementation Lead",
+      "company": "Three60 Consult",
       "location": "Auckland CBD, Auckland",
       "salary": null,
-      "url": "https://nz.seek.com/job/95979574",
+      "url": "https://nz.seek.com/job/95960757",
       "posted": "2026-11-18",
       "status": "not_found",
       "employer_name": null,
@@ -3305,13 +3305,13 @@
       "recruiter": false
     },
     {
-      "id": "95960757",
+      "id": "95979574",
       "source": "seek",
-      "title": "Process Automation & AI Implementation Lead",
-      "company": "Three60 Consult",
+      "title": "Network Engineer",
+      "company": "RWA People",
       "location": "Auckland CBD, Auckland",
       "salary": null,
-      "url": "https://nz.seek.com/job/95960757",
+      "url": "https://nz.seek.com/job/95979574",
       "posted": "2026-11-18",
       "status": "not_found",
       "employer_name": null,
@@ -3425,6 +3425,21 @@
       "recruiter": false
     },
     {
+      "id": "95957083",
+      "source": "seek",
+      "title": "Test Lead",
+      "company": "Beyond Recruitment",
+      "location": "Petone, Wellington",
+      "salary": null,
+      "url": "https://nz.seek.com/job/95957083",
+      "posted": "2026-11-17",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-12",
+      "recruiter": true
+    },
+    {
       "id": "95929776",
       "source": "seek",
       "title": "Data Warehouse & BI Specialist",
@@ -3437,6 +3452,21 @@
       "employer_name": null,
       "expiry": null,
       "first_seen": "2026-12-04",
+      "recruiter": true
+    },
+    {
+      "id": "95910081",
+      "source": "seek",
+      "title": "Data Engineering Lead",
+      "company": "Potentia",
+      "location": "Christchurch, Canterbury",
+      "salary": "Base Salary + KiwiSaver + Great Employee Benefits",
+      "url": "https://nz.seek.com/job/95910081",
+      "posted": "2026-11-16",
+      "status": "not_found",
+      "employer_name": null,
+      "expiry": null,
+      "first_seen": "2026-12-10",
       "recruiter": true
     },
     {
@@ -3467,21 +3497,6 @@
       "employer_name": null,
       "expiry": null,
       "first_seen": "2026-12-10",
-      "recruiter": false
-    },
-    {
-      "id": "95846730",
-      "source": "seek",
-      "title": "IT Systems & Security Administrator",
-      "company": "Alpine Spas",
-      "location": "Christchurch Central, Canterbury",
-      "salary": null,
-      "url": "https://nz.seek.com/job/95846730",
-      "posted": "2026-11-12",
-      "status": "not_found",
-      "employer_name": null,
-      "expiry": null,
-      "first_seen": "2026-12-04",
       "recruiter": false
     }
   ]
