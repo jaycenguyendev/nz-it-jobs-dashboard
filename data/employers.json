@@ -180,7 +180,7 @@
     "status": "accredited"
   },
   "bishop associates recruitment": {
-    "checked": "2026-12-06T07:07:50.532421+00:00",
+    "checked": "2026-12-13T13:03:19.353638+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -707,6 +707,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "loyaltyhub": {
+    "checked": "2026-12-13T13:03:21.023698+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "luma analytics": {
     "checked": "2026-12-11T14:50:57.044660+00:00",
     "employer_name": "LUMA ANALYTICS LIMITED",
@@ -1146,7 +1152,7 @@
     "status": "not_found"
   },
   "st pierre s sushi": {
-    "checked": "2026-12-06T07:07:44.351978+00:00",
+    "checked": "2026-12-13T13:03:09.421980+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -1159,6 +1165,12 @@
   },
   "stats": {
     "checked": "2026-12-06T07:07:47.259665+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "stonewood group": {
+    "checked": "2026-12-13T13:03:14.004484+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -1188,10 +1200,10 @@
     "status": "accredited"
   },
   "talegent": {
-    "checked": "2026-12-04T09:52:34.892883+00:00",
+    "checked": "2026-12-13T13:03:11.254477+00:00",
     "employer_name": "TALEGENT LP",
     "expiry": "2027-10-06",
-    "status": "accredited"
+    "status": "check"
   },
   "talent evolved": {
     "checked": "2026-12-11T14:49:47.638559+00:00",
@@ -1236,7 +1248,7 @@
     "status": "not_found"
   },
   "techspace consulting": {
-    "checked": "2026-12-06T07:07:52.986281+00:00",
+    "checked": "2026-12-13T13:03:22.607822+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -1371,6 +1383,12 @@
     "checked": "2026-12-10T14:12:37.445571+00:00",
     "employer_name": "Victoria University of Wellington",
     "expiry": "2028-05-15",
+    "status": "accredited"
+  },
+  "vitruvius": {
+    "checked": "2026-12-13T13:03:17.748216+00:00",
+    "employer_name": "VITRUVIUS LIMITED",
+    "expiry": "2028-07-22",
     "status": "accredited"
   },
   "watercare": {
