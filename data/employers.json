@@ -24,7 +24,7 @@
     "status": "check"
   },
   "adt security": {
-    "checked": "2026-12-07T07:44:40.721397+00:00",
+    "checked": "2026-12-14T13:45:28.226534+00:00",
     "employer_name": "ADT SECURITY LIMITED",
     "expiry": "2028-11-09",
     "status": "accredited"
@@ -85,6 +85,12 @@
   },
   "aply": {
     "checked": "2026-12-11T14:49:45.885981+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "asahi beverages": {
+    "checked": "2026-12-14T13:45:01.339681+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -221,6 +227,12 @@
     "expiry": "2028-06-24",
     "status": "accredited"
   },
+  "clanwilliam anz": {
+    "checked": "2026-12-14T13:45:18.421387+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "clarkson electrical": {
     "checked": "2026-12-10T14:12:39.123288+00:00",
     "employer_name": "CLARKSON ELECTRICAL LIMITED",
@@ -287,6 +299,18 @@
     "expiry": null,
     "status": "not_found"
   },
+  "datastar": {
+    "checked": "2026-12-14T13:45:09.135106+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
+  "dds it": {
+    "checked": "2026-12-14T13:45:25.123326+00:00",
+    "employer_name": "DIGITAL DATA SYSTEMS LIMITED",
+    "expiry": "2028-06-12",
+    "status": "accredited"
+  },
   "deloitte": {
     "checked": "2026-12-04T09:50:10.441984+00:00",
     "employer_name": "Deloitte Trading Trust",
@@ -298,6 +322,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "desktop technology services": {
+    "checked": "2026-12-14T13:45:05.586010+00:00",
+    "employer_name": "DESKTOP TECHNOLOGY SERVICES LIMITED",
+    "expiry": "2028-09-18",
+    "status": "accredited"
   },
   "digital garage": {
     "checked": "2026-12-11T14:50:01.596524+00:00",
@@ -540,7 +570,7 @@
     "status": "accredited"
   },
   "hi technology innovation": {
-    "checked": "2026-12-07T07:44:47.205026+00:00",
+    "checked": "2026-12-14T13:45:33.289128+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -623,6 +653,12 @@
     "expiry": "2028-05-13",
     "status": "accredited"
   },
+  "jigsaw staffing": {
+    "checked": "2026-12-14T13:44:59.657414+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "kaingaroa tipu": {
     "checked": "2026-12-10T14:12:42.533791+00:00",
     "employer_name": "KAINGAROA TIPU LIMITED",
@@ -642,7 +678,7 @@
     "status": "not_found"
   },
   "kea aerospace": {
-    "checked": "2026-12-07T07:44:27.948750+00:00",
+    "checked": "2026-12-14T13:45:10.785376+00:00",
     "employer_name": "KEA AEROSPACE LIMITED",
     "expiry": "2027-07-23",
     "status": "accredited"
@@ -707,6 +743,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "logical it services": {
+    "checked": "2026-12-14T13:45:07.436963+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "loyaltyhub": {
     "checked": "2026-12-13T13:03:21.023698+00:00",
     "employer_name": null,
@@ -718,6 +760,12 @@
     "employer_name": "LUMA ANALYTICS LIMITED",
     "expiry": "2028-09-03",
     "status": "accredited"
+  },
+  "manaaki ora": {
+    "checked": "2026-12-14T13:45:03.825941+00:00",
+    "employer_name": "MANAAKI ORA TRUST",
+    "expiry": "2027-01-21",
+    "status": "check"
   },
   "manage my health": {
     "checked": "2026-12-04T10:13:59.519685+00:00",
@@ -773,6 +821,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "ministry for cities environment regions and transport": {
+    "checked": "2026-12-14T13:45:23.460162+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "mitoq": {
     "checked": "2026-12-11T14:51:16.519077+00:00",
     "employer_name": "MITOQ LIMITED",
@@ -798,7 +852,7 @@
     "status": "check"
   },
   "mtf finance": {
-    "checked": "2026-12-07T07:44:39.055007+00:00",
+    "checked": "2026-12-14T13:45:20.141182+00:00",
     "employer_name": "MOTOR TRADE FINANCE LIMITED",
     "expiry": "2027-12-01",
     "status": "accredited"
@@ -875,6 +929,12 @@
     "expiry": "2027-09-11",
     "status": "accredited"
   },
+  "onside support coordination": {
+    "checked": "2026-12-14T13:45:21.781285+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "open country dairy": {
     "checked": "2026-12-10T14:12:47.486513+00:00",
     "employer_name": "OPEN COUNTRY DAIRY LIMITED",
@@ -910,6 +970,12 @@
     "employer_name": "PASEFIKA FAMILY HEALTH GROUP LIMITED",
     "expiry": "2028-09-22",
     "status": "accredited"
+  },
+  "pbs": {
+    "checked": "2026-12-14T13:45:29.978893+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
   },
   "perpetual guardian": {
     "checked": "2026-12-11T14:51:23.002907+00:00",
@@ -1145,6 +1211,12 @@
     "expiry": "2027-07-09",
     "status": "check"
   },
+  "spectrum consulting": {
+    "checked": "2026-12-14T13:45:31.623247+00:00",
+    "employer_name": "SPECTRUM CONSULTING LIMITED",
+    "expiry": "2027-06-11",
+    "status": "accredited"
+  },
   "sprout group": {
     "checked": "2026-12-11T14:51:14.845181+00:00",
     "employer_name": null,
@@ -1242,7 +1314,7 @@
     "status": "not_found"
   },
   "tech angel": {
-    "checked": "2026-12-07T07:44:30.205984+00:00",
+    "checked": "2026-12-14T13:45:15.936743+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -1312,6 +1384,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "tower insurance": {
+    "checked": "2026-12-14T13:45:12.424638+00:00",
+    "employer_name": "TOWER LIMITED",
+    "expiry": "2028-10-02",
+    "status": "accredited"
   },
   "tr group": {
     "checked": "2026-12-04T10:13:46.829259+00:00",
@@ -1401,6 +1479,12 @@
     "checked": "2026-12-11T14:50:38.723168+00:00",
     "employer_name": "WEL NETWORKS LIMITED",
     "expiry": "2028-09-01",
+    "status": "accredited"
+  },
+  "wellington city council": {
+    "checked": "2026-12-14T13:45:14.085494+00:00",
+    "employer_name": "Wellington City Council",
+    "expiry": "2028-05-16",
     "status": "accredited"
   },
   "whakatane mill": {
