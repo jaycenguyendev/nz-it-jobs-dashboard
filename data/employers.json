@@ -209,10 +209,22 @@
     "expiry": null,
     "status": "not_found"
   },
+  "bridged it services": {
+    "checked": "2026-12-15T19:21:34.493238+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "cello group": {
     "checked": "2026-12-11T14:50:16.559005+00:00",
     "employer_name": "CELLO GROUP LIMITED",
     "expiry": "2027-06-23",
+    "status": "accredited"
+  },
+  "central otago district council": {
+    "checked": "2026-12-15T19:21:42.892567+00:00",
+    "employer_name": "Central Otago District Council",
+    "expiry": "2028-05-29",
     "status": "accredited"
   },
   "cervin holdings": {
@@ -226,6 +238,12 @@
     "employer_name": "CHAPMAN TRIPP LIMITED",
     "expiry": "2028-06-24",
     "status": "accredited"
+  },
+  "civil aviation authority": {
+    "checked": "2026-12-15T19:22:01.233609+00:00",
+    "employer_name": "Civil Aviation Authority of New Zealand",
+    "expiry": "2028-10-09",
+    "status": "check"
   },
   "clanwilliam anz": {
     "checked": "2026-12-14T13:45:18.421387+00:00",
@@ -287,11 +305,23 @@
     "expiry": "2028-07-16",
     "status": "accredited"
   },
+  "crrc locomotive rolling stock service": {
+    "checked": "2026-12-15T19:21:54.678009+00:00",
+    "employer_name": "NEW ZEALAND CRRC LOCOMOTIVE & ROLLING STOCK SERVICE LIMITED",
+    "expiry": "2027-08-08",
+    "status": "accredited"
+  },
   "cyclone": {
     "checked": "2026-12-11T14:48:37.675320+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "daifuku": {
+    "checked": "2026-12-15T19:21:45.033192+00:00",
+    "employer_name": "DAIFUKU NEW ZEALAND LIMITED",
+    "expiry": "2028-08-03",
+    "status": "accredited"
   },
   "dairy goat co op": {
     "checked": "2026-12-11T14:51:13.162439+00:00",
@@ -443,6 +473,12 @@
     "expiry": "2028-08-06",
     "status": "accredited"
   },
+  "fisher paykel healthcare": {
+    "checked": "2026-12-15T19:21:50.577962+00:00",
+    "employer_name": "FISHER & PAYKEL HEALTHCARE LIMITED",
+    "expiry": "2028-03-12",
+    "status": "accredited"
+  },
   "fletcher building": {
     "checked": "2026-12-05T07:21:24.342427+00:00",
     "employer_name": "FLETCHER BUILDING HOLDINGS LIMITED",
@@ -489,6 +525,12 @@
     "checked": "2026-12-10T14:12:28.694834+00:00",
     "employer_name": "FRESH DIRECT LIMITED",
     "expiry": "2028-06-10",
+    "status": "accredited"
+  },
+  "fujitsu": {
+    "checked": "2026-12-15T19:21:56.320809+00:00",
+    "employer_name": "FUJITSU NEW ZEALAND LIMITED",
+    "expiry": "2028-09-09",
     "status": "accredited"
   },
   "gallagher group": {
@@ -749,6 +791,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "logical solutions 2020": {
+    "checked": "2026-12-15T19:21:36.675272+00:00",
+    "employer_name": null,
+    "expiry": null,
+    "status": "not_found"
+  },
   "loyaltyhub": {
     "checked": "2026-12-13T13:03:21.023698+00:00",
     "employer_name": null,
@@ -900,7 +948,7 @@
     "status": "not_found"
   },
   "nomos one": {
-    "checked": "2026-12-08T10:43:54.566186+00:00",
+    "checked": "2026-12-15T19:22:02.918675+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -912,7 +960,7 @@
     "status": "accredited"
   },
   "nurses organisation": {
-    "checked": "2026-12-08T10:43:45.515891+00:00",
+    "checked": "2026-12-15T19:21:59.596893+00:00",
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
@@ -1073,6 +1121,12 @@
     "expiry": "2027-10-14",
     "status": "check"
   },
+  "red cross": {
+    "checked": "2026-12-15T19:21:52.189245+00:00",
+    "employer_name": "NEW ZEALAND RED CROSS INCORPORATED",
+    "expiry": "2027-06-05",
+    "status": "check"
+  },
   "reliance transport": {
     "checked": "2026-12-04T09:52:01.331600+00:00",
     "employer_name": "RELIANCE TRANSPORT LIMITED",
@@ -1086,7 +1140,7 @@
     "status": "accredited"
   },
   "robert half": {
-    "checked": "2026-12-04T09:50:55.046130+00:00",
+    "checked": "2026-12-15T19:21:47.496137+00:00",
     "employer_name": "ROBERT HALF NEW ZEALAND LIMITED",
     "expiry": "2028-05-21",
     "status": "accredited"
@@ -1120,6 +1174,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "ryman healthcare": {
+    "checked": "2026-12-15T19:21:57.930013+00:00",
+    "employer_name": "RYMAN HEALTHCARE LIMITED",
+    "expiry": "2028-06-15",
+    "status": "accredited"
   },
   "s stock exchange": {
     "checked": "2026-12-11T14:48:32.618269+00:00",
@@ -1156,6 +1216,12 @@
     "employer_name": null,
     "expiry": null,
     "status": "not_found"
+  },
+  "service dynamics": {
+    "checked": "2026-12-15T19:22:08.672667+00:00",
+    "employer_name": "SERVICE DYNAMICS LIMITED",
+    "expiry": "2027-03-18",
+    "status": "accredited"
   },
   "sitehost": {
     "checked": "2026-12-11T14:48:48.421224+00:00",
@@ -1200,7 +1266,7 @@
     "status": "accredited"
   },
   "space operations": {
-    "checked": "2026-12-08T10:43:50.853656+00:00",
+    "checked": "2026-12-15T19:22:06.132857+00:00",
     "employer_name": "SPACE OPERATIONS NEW ZEALAND LIMITED",
     "expiry": "2027-06-04",
     "status": "accredited"
@@ -1343,6 +1409,12 @@
     "expiry": null,
     "status": "not_found"
   },
+  "thatch cloud": {
+    "checked": "2026-12-15T19:21:48.851796+00:00",
+    "employer_name": "THATCH CLOUD LIMITED",
+    "expiry": "2027-12-14",
+    "status": "accredited"
+  },
   "the drug detection agency": {
     "checked": "2026-12-04T10:13:17.278791+00:00",
     "employer_name": null,
@@ -1404,7 +1476,7 @@
     "status": "accredited"
   },
   "tribe group": {
-    "checked": "2026-12-07T07:44:31.887161+00:00",
+    "checked": "2026-12-15T19:21:39.320857+00:00",
     "employer_name": "TRIBE (NEW ZEALAND) LIMITED",
     "expiry": "2028-06-18",
     "status": "accredited"
